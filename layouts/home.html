@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ $p := .Paginate (where site.RegularPages "Section" "posts") }}
+{{ partial "posts.html" $p.Pages }}
+{{ partial "pagination.html" . }}
+{{ end }}

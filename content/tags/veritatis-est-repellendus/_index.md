@@ -1,0 +1,3 @@
+---
+title: Veritatis est repellendus
+---

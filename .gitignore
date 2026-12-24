@@ -1,0 +1,8 @@
+/.work/
+/public/
+/resources/
+/.hugo_build.lock
+/.valjean/*
+!/.valjean/config.json
+!/.valjean/old-urls.tsv
+!/.valjean/redirect-list.tsv

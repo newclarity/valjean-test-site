@@ -1,0 +1,8 @@
+{{ range . }}
+<article class="card">
+{{ with .Params.images }}<img src="{{ index . 0 }}" alt="" loading="lazy">{{ end }}
+<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+<p class="meta">{{ .Date.Format "January 2, 2006" }}{{ with .Params.wp_comments }} · {{ . }} {{ cond (eq . 1) "comment" "comments" }}{{ end }}</p>
+<p>{{ .Summary | plainify | truncate 220 }}</p>
+</article>
+{{ end }}

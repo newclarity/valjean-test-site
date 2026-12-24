@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en-us" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}">{{ end }}
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+<header><a class="site" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+<p>A demonstration blog converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>. The text is filler.</p></header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer><a href="{{ "/categories/" | relURL }}">Categories</a> · <a href="{{ "/tags/" | relURL }}">Tags</a> · <a href="{{ "/index.xml" | relURL }}">Feed</a></footer>
+</body>
+</html>

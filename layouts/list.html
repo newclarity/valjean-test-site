@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ if eq .Kind "taxonomy" }}
+<ul class="terms">{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ len .Pages }})</li>{{ end }}</ul>
+{{ else }}
+{{ $p := .Paginate .RegularPages }}
+{{ partial "posts.html" $p.Pages }}
+{{ partial "pagination.html" . }}
+{{ end }}
+{{ end }}

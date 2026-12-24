@@ -1,0 +1,324 @@
+# valjean site file. Edit it, then run `valjean check` and `valjean convert`
+# with this file's name. Every key is documented in the valjean README.
+
+key: newclarity-us
+# Every host the site was served from; the first is where missing media is
+# downloaded from. Links to any of them become site-relative.
+domains:
+  - newclarity.us
+sources:
+  # wxr: path/to/export.xml
+  dump: wordpress/blog.sql
+  table_prefix: wp_
+  # A copy of the old web root; media is copied from here, else downloaded.
+  docroot: static  # the old site's wp-content/uploads is here
+# post_types: [post, page]
+
+# Each WordPress taxonomy, the Hugo taxonomy it becomes, and its terms.
+# Map an old slug to a new slug, to several ([a, b]), to another taxonomy
+# (tags:b), or to [] to drop it. Unlisted terms keep their slug, so delete
+# the lines you don't change. names: gives display names to new slugs.
+taxonomies:
+  category:
+    hugo: categories
+    terms:
+      aperiam-mollitia: aperiam-mollitia  # 43, Aperiam mollitia
+      assumenda-ea-hic: assumenda-ea-hic  # 44, Assumenda ea hic
+      assumenda-voluptas: assumenda-voluptas  # 45, Assumenda voluptas
+      aut-at: aut-at  # 35, Aut at
+      delectus-accusantium: delectus-accusantium  # 40, Delectus accusantium
+      eaque-commodi-unde: eaque-commodi-unde  # 38, Eaque commodi unde
+      eaque-eos: eaque-eos  # 31, Eaque eos
+      est: est  # 46, Est
+      excepturi: excepturi  # 37, Excepturi
+      illum: illum  # 45, Illum
+      lipsum: lipsum  # 46, Lipsum
+      minus: minus  # 45, Minus
+      molestias: molestias  # 41, Molestias
+      nemo-et: nemo-et  # 48, Nemo et
+      nihil-sed: nihil-sed  # 32, Nihil sed
+      nisi-vel: nisi-vel  # 50, Nisi vel
+      nulla-non: nulla-non  # 46, Nulla non
+      occaecati-rerum-hic: occaecati-rerum-hic  # 40, Occaecati rerum hic
+      possimus-quo: possimus-quo  # 35, Possimus quo
+      quo-similique: quo-similique  # 37, Quo similique
+      quod-non-harum: quod-non-harum  # 40, Quod non harum
+      sequi-quibusdam-ipsum: sequi-quibusdam-ipsum  # 43, Sequi quibusdam ipsum
+      sit: sit  # 45, Sit
+      velit-ut: velit-ut  # 48, Velit ut
+      vitae-quam: vitae-quam  # 36, Vitae quam
+      voluptatum-dolores: voluptatum-dolores  # 46, Voluptatum dolores
+  post_tag:
+    hugo: tags
+    terms:
+      a-excepturi: a-excepturi  # 3, A excepturi
+      ab-quos-sed: ab-quos-sed  # 3, Ab quos sed
+      accusantium-incidunt-ea: accusantium-incidunt-ea  # 6, Accusantium incidunt ea
+      accusantium-placeat: accusantium-placeat  # 9, Accusantium placeat
+      ad-repudiandae-dolores: ad-repudiandae-dolores  # 5, Ad repudiandae dolores
+      adipisci-alias: adipisci-alias  # 4, Adipisci alias
+      aliquam-sunt: aliquam-sunt  # 6, Aliquam sunt
+      aliquid-inventore: aliquid-inventore  # 8, Aliquid inventore
+      amet: amet  # 6, Amet
+      amet-nulla-aut: amet-nulla-aut  # 7, Amet nulla aut
+      animi-consequatur-quia: animi-consequatur-quia  # 4, Animi consequatur quia
+      animi-qui: animi-qui  # 6, Animi qui
+      aperiam: aperiam  # 2, Aperiam
+      aperiam-quae-distinctio: aperiam-quae-distinctio  # 4, Aperiam quae distinctio
+      aperiam-sit: aperiam-sit  # 3, Aperiam sit
+      architecto: architecto  # 5, Architecto
+      architecto-sint-hic: architecto-sint-hic  # 1, Architecto sint hic
+      asperiores: asperiores  # 4, Asperiores
+      asperiores-magnam: asperiores-magnam  # 4, Asperiores magnam
+      aspernatur-facilis: aspernatur-facilis  # 2, Aspernatur facilis
+      aspernatur-minus: aspernatur-minus  # 4, Aspernatur minus
+      assumenda-minus: assumenda-minus  # 5, Assumenda minus
+      assumenda-officia-ad: assumenda-officia-ad  # 4, Assumenda officia ad
+      atque-deleniti: atque-deleniti  # 6, Atque deleniti
+      aut: aut  # 5, Aut
+      aut-aliquid: aut-aliquid  # 3, Aut aliquid
+      aut-cumque: aut-cumque  # 2, Aut cumque
+      aut-enim: aut-enim  # 6, Aut enim
+      aut-excepturi: aut-excepturi  # 6, Aut excepturi
+      beatae-nulla-dolorem: beatae-nulla-dolorem  # 7, Beatae nulla dolorem
+      commodi-ullam: commodi-ullam  # 4, Commodi ullam
+      consequatur: consequatur  # 5, Consequatur
+      consequatur-dolorem: consequatur-dolorem  # 6, Consequatur dolorem
+      consequatur-optio: consequatur-optio  # 2, Consequatur optio
+      consequuntur-at: consequuntur-at  # 6, Consequuntur at
+      corrupti-autem: corrupti-autem  # 5, Corrupti autem
+      corrupti-possimus: corrupti-possimus  # 5, Corrupti possimus
+      culpa: culpa  # 3, Culpa
+      culpa-quis: culpa-quis  # 5, Culpa quis
+      cum-non: cum-non  # 4, Cum non
+      cumque-odio: cumque-odio  # 3, Cumque odio
+      cumque-possimus: cumque-possimus  # 9, Cumque possimus
+      cupiditate-beatae: cupiditate-beatae  # 5, Cupiditate beatae
+      debitis-et: debitis-et  # 6, Debitis et
+      delectus-impedit-quod: delectus-impedit-quod  # 4, Delectus impedit quod
+      dignissimos-exercitationem-dolores: dignissimos-exercitationem-dolores  # 5, Dignissimos exercitationem dolores
+      dignissimos-in: dignissimos-in  # 6, Dignissimos in
+      dolor-deserunt: dolor-deserunt  # 4, Dolor deserunt
+      dolor-reiciendis-et: dolor-reiciendis-et  # 4, Dolor reiciendis et
+      dolor-ut: dolor-ut  # 9, Dolor ut
+      dolor-vero: dolor-vero  # 9, Dolor vero
+      dolore-sit-est: dolore-sit-est  # 5, Dolore sit est
+      dolore-ut-quam: dolore-ut-quam  # 2, Dolore ut quam
+      dolorem: dolorem  # 2, Dolorem
+      dolorem-cumque-eos: dolorem-cumque-eos  # 4, Dolorem cumque eos
+      dolorem-veritatis-dolore: dolorem-veritatis-dolore  # 7, Dolorem veritatis dolore
+      doloremque-fugiat-sed: doloremque-fugiat-sed  # 9, Doloremque fugiat sed
+      dolores: dolores  # 2, Dolores
+      dolores-enim: dolores-enim  # 5, Dolores enim
+      dolores-necessitatibus-ullam: dolores-necessitatibus-ullam  # 4, Dolores necessitatibus ullam
+      doloribus-accusamus-magni: doloribus-accusamus-magni  # 6, Doloribus accusamus magni
+      dolorum: dolorum  # 3, Dolorum
+      dolorum-non: dolorum-non  # 2, Dolorum non
+      ducimus-expedita: ducimus-expedita  # 3, Ducimus expedita
+      earum-est: earum-est  # 7, Earum est
+      eius-libero-dolores: eius-libero-dolores  # 5, Eius libero dolores
+      enim: enim  # 4, Enim
+      enim-consequatur: enim-consequatur  # 2, Enim consequatur
+      eos-iure-dolorum: eos-iure-dolorum  # 7, Eos iure dolorum
+      esse-ducimus-voluptatem: esse-ducimus-voluptatem  # 6, Esse ducimus voluptatem
+      esse-pariatur-blanditiis: esse-pariatur-blanditiis  # 6, Esse pariatur blanditiis
+      esse-qui-corrupti: esse-qui-corrupti  # 5, Esse qui corrupti
+      est: est  # 6, Est
+      est-aut: est-aut  # 3, Est aut
+      est-dolor-et: est-dolor-et  # 1, Est dolor et
+      est-et-et: est-et-et  # 6, Est et et
+      est-repellendus: est-repellendus  # 3, Est repellendus
+      est-voluptas: est-voluptas  # 4, Est voluptas
+      et: et  # 5, Et
+      et-aliquam-illo: et-aliquam-illo  # 7, Et aliquam illo
+      et-cumque-a: et-cumque-a  # 4, Et cumque a
+      et-eum: et-eum  # 5, Et eum
+      et-maiores: et-maiores  # 2, Et maiores
+      et-molestiae: et-molestiae  # 7, Et molestiae
+      et-sunt: et-sunt  # 3, Et sunt
+      eveniet: eveniet  # 4, Eveniet
+      eveniet-nihil: eveniet-nihil  # 9, Eveniet nihil
+      ex: ex  # 7, Ex
+      ex-error: ex-error  # 2, Ex error
+      excepturi-tenetur: excepturi-tenetur  # 4, Excepturi tenetur
+      explicabo-necessitatibus: explicabo-necessitatibus  # 7, Explicabo necessitatibus
+      facere-rerum-fuga: facere-rerum-fuga  # 4, Facere rerum fuga
+      fugiat-explicabo-consequuntur: fugiat-explicabo-consequuntur  # 7, Fugiat explicabo consequuntur
+      id: id  # 4, Id
+      illo: illo  # 5, Illo
+      illum-dolorem-sint: illum-dolorem-sint  # 5, Illum dolorem sint
+      illum-esse: illum-esse  # 9, Illum esse
+      illum-impedit-quia: illum-impedit-quia  # 7, Illum impedit quia
+      impedit-autem: impedit-autem  # 7, Impedit autem
+      in: in  # 9, In
+      in-neque: in-neque  # 4, In neque
+      in-nisi: in-nisi  # 1, In nisi
+      in-numquam: in-numquam  # 2, In numquam
+      in-similique: in-similique  # 2, In similique
+      incidunt-praesentium: incidunt-praesentium  # 7, Incidunt praesentium
+      inventore-pariatur-dolores: inventore-pariatur-dolores  # 2, Inventore pariatur dolores
+      ipsa-aut: ipsa-aut  # 5, Ipsa aut
+      ipsam-enim-unde: ipsam-enim-unde  # 3, Ipsam enim unde
+      itaque-eligendi: itaque-eligendi  # 7, Itaque eligendi
+      itaque-quo-iure: itaque-quo-iure  # 2, Itaque quo iure
+      laboriosam: laboriosam  # 3, Laboriosam
+      laboriosam-et: laboriosam-et  # 4, Laboriosam et
+      laborum: laborum  # 6, Laborum
+      laborum-omnis-id: laborum-omnis-id  # 3, Laborum omnis id
+      laudantium-aut: laudantium-aut  # 2, Laudantium aut
+      libero: libero  # 7, Libero
+      libero-omnis: libero-omnis  # 5, Libero omnis
+      magnam-quia: magnam-quia  # 8, Magnam quia
+      magni-deserunt: magni-deserunt  # 4, Magni deserunt
+      magni-porro-neque: magni-porro-neque  # 2, Magni porro neque
+      maxime: maxime  # 8, Maxime
+      minima-quos-eveniet: minima-quos-eveniet  # 3, Minima quos eveniet
+      minus: minus  # 4, Minus
+      molestias-doloribus: molestias-doloribus  # 5, Molestias doloribus
+      natus: natus  # 1, Natus
+      natus-maiores: natus-maiores  # 6, Natus maiores
+      necessitatibus-et: necessitatibus-et  # 5, Necessitatibus et
+      nemo-laboriosam-est: nemo-laboriosam-est  # 8, Nemo laboriosam est
+      neque: neque  # 6, Neque
+      nihil: nihil  # 2, Nihil
+      nihil-consequuntur: nihil-consequuntur  # 3, Nihil consequuntur
+      nihil-tempore: nihil-tempore  # 2, Nihil tempore
+      non-deleniti: non-deleniti  # 1, Non deleniti
+      non-non: non-non  # 2, Non non
+      non-sapiente: non-sapiente  # 3, Non sapiente
+      non-voluptatibus-facere: non-voluptatibus-facere  # 3, Non voluptatibus facere
+      numquam: numquam  # 2, Numquam
+      numquam-perspiciatis: numquam-perspiciatis  # 3, Numquam perspiciatis
+      occaecati: occaecati  # 4, Occaecati
+      odit-saepe: odit-saepe  # 2, Odit saepe
+      officiis: officiis  # 1, Officiis
+      officiis-magnam: officiis-magnam  # 11, Officiis magnam
+      officiis-non-quia: officiis-non-quia  # 5, Officiis non quia
+      omnis-corrupti: omnis-corrupti  # 2, Omnis corrupti
+      perspiciatis: perspiciatis  # 6, Perspiciatis
+      perspiciatis-enim: perspiciatis-enim  # 7, Perspiciatis enim
+      perspiciatis-nihil-voluptatem: perspiciatis-nihil-voluptatem  # 5, Perspiciatis nihil voluptatem
+      placeat-minus-molestiae: placeat-minus-molestiae  # 4, Placeat minus molestiae
+      porro-nostrum: porro-nostrum  # 6, Porro nostrum
+      possimus: possimus  # 6, Possimus
+      praesentium: praesentium  # 2, Praesentium
+      praesentium-asperiores: praesentium-asperiores  # 6, Praesentium asperiores
+      provident-magnam: provident-magnam  # 2, Provident magnam
+      quae-veritatis: quae-veritatis  # 4, Quae veritatis
+      quaerat: quaerat  # 3, Quaerat
+      quaerat-est-dolores: quaerat-est-dolores  # 4, Quaerat est dolores
+      quaerat-omnis-debitis: quaerat-omnis-debitis  # 3, Quaerat omnis debitis
+      quaerat-porro: quaerat-porro  # 4, Quaerat porro
+      quasi-eos: quasi-eos  # 3, Quasi eos
+      qui: qui  # 5, Qui
+      qui-esse: qui-esse  # 4, Qui esse
+      qui-qui: qui-qui  # 3, Qui qui
+      quia-at: quia-at  # 3, Quia at
+      quia-est: quia-est  # 6, Quia est
+      quis-dolore-eveniet: quis-dolore-eveniet  # 6, Quis dolore eveniet
+      quis-placeat-odit: quis-placeat-odit  # 3, Quis placeat odit
+      quisquam-animi: quisquam-animi  # 4, Quisquam animi
+      quisquam-et: quisquam-et  # 4, Quisquam et
+      quisquam-harum-autem: quisquam-harum-autem  # 3, Quisquam harum autem
+      quisquam-rem: quisquam-rem  # 5, Quisquam rem
+      quo-inventore-eum: quo-inventore-eum  # 5, Quo inventore eum
+      quo-nulla: quo-nulla  # 3, Quo nulla
+      quo-voluptas: quo-voluptas  # 9, Quo voluptas
+      quod-officia: quod-officia  # 4, Quod officia
+      reiciendis-aut: reiciendis-aut  # 9, Reiciendis aut
+      reiciendis-delectus: reiciendis-delectus  # 7, Reiciendis delectus
+      reiciendis-quia: reiciendis-quia  # 5, Reiciendis quia
+      rem-quia: rem-quia  # 5, Rem quia
+      repellat-ea: repellat-ea  # 4, Repellat ea
+      repellendus: repellendus  # 5, Repellendus
+      repellendus-cumque: repellendus-cumque  # 7, Repellendus cumque
+      rerum-et: rerum-et  # 7, Rerum et
+      rerum-maiores: rerum-maiores  # 6, Rerum maiores
+      sed: sed  # 3, Sed
+      sed-repudiandae: sed-repudiandae  # 8, Sed repudiandae
+      sequi-incidunt: sequi-incidunt  # 6, Sequi incidunt
+      sint-asperiores: sint-asperiores  # 8, Sint asperiores
+      sunt-et-temporibus: sunt-et-temporibus  # 6, Sunt et temporibus
+      sunt-nisi: sunt-nisi  # 3, Sunt nisi
+      sunt-voluptatibus: sunt-voluptatibus  # 6, Sunt voluptatibus
+      tempore: tempore  # 4, Tempore
+      tempore-corrupti: tempore-corrupti  # 5, Tempore corrupti
+      totam-exercitationem: totam-exercitationem  # 5, Totam exercitationem
+      totam-nesciunt: totam-nesciunt  # 7, Totam nesciunt
+      ullam-animi-deserunt: ullam-animi-deserunt  # 1, Ullam animi deserunt
+      ut: ut  # 6, Ut
+      ut-et-asperiores: ut-et-asperiores  # 2, Ut et asperiores
+      ut-explicabo: ut-explicabo  # 7, Ut explicabo
+      ut-id: ut-id  # 6, Ut id
+      ut-quas: ut-quas  # 2, Ut quas
+      ut-sed: ut-sed  # 5, Ut sed
+      ut-sit-a: ut-sit-a  # 2, Ut sit a
+      ut-vitae: ut-vitae  # 4, Ut vitae
+      vel: vel  # 4, Vel
+      vel-natus: vel-natus  # 5, Vel natus
+      vel-voluptas: vel-voluptas  # 4, Vel voluptas
+      vel-voluptates-tempora: vel-voluptates-tempora  # 5, Vel voluptates tempora
+      velit: velit  # 4, Velit
+      velit-porro: velit-porro  # 4, Velit porro
+      velit-quia-voluptatum: velit-quia-voluptatum  # 5, Velit quia voluptatum
+      veniam-aperiam: veniam-aperiam  # 6, Veniam aperiam
+      veritatis-est-repellendus: veritatis-est-repellendus  # 3, Veritatis est repellendus
+      vitae-autem: vitae-autem  # 5, Vitae autem
+      vitae-quae: vitae-quae  # 4, Vitae quae
+      voluptas: voluptas  # 4, Voluptas
+      voluptas-et: voluptas-et  # 8, Voluptas et
+      voluptas-rerum: voluptas-rerum  # 5, Voluptas rerum
+      voluptas-velit-voluptatem: voluptas-velit-voluptatem  # 5, Voluptas velit voluptatem
+      voluptate-accusamus: voluptate-accusamus  # 6, Voluptate accusamus
+      voluptate-qui: voluptate-qui  # 4, Voluptate qui
+      voluptatem: voluptatem  # 3, Voluptatem
+      voluptatem-blanditiis-architecto: voluptatem-blanditiis-architecto  # 5, Voluptatem blanditiis architecto
+      voluptatem-dignissimos: voluptatem-dignissimos  # 4, Voluptatem dignissimos
+      voluptatem-et: voluptatem-et  # 10, Voluptatem et
+      voluptatem-facere: voluptatem-facere  # 4, Voluptatem facere
+      voluptatem-in-officiis: voluptatem-in-officiis  # 6, Voluptatem in officiis
+      voluptatem-quia-fugiat: voluptatem-quia-fugiat  # 5, Voluptatem quia fugiat
+      voluptatem-repudiandae: voluptatem-repudiandae  # 4, Voluptatem repudiandae
+      voluptates-esse: voluptates-esse  # 4, Voluptates esse
+      voluptatum-dignissimos-occaecati: voluptatum-dignissimos-occaecati  # 2, Voluptatum dignissimos occaecati
+      voluptatum-dolor: voluptatum-dolor  # 3, Voluptatum dolor
+
+# author: is written for sites with more than one author, from the display name.
+# authors: sets the name by nicename (the slug in /author/x/), and turns author: on.
+# authors:
+#   jane-doe: Jane Doe
+
+# Postmeta copied into front matter: meta key: front matter field (empty keeps the key).
+# convert lists the keys your posts have in .valjean/meta-keys.tsv.
+# meta:
+#   _yoast_wpseo_metadesc: description
+#   subtitle: ""
+
+# Terms added to every item from this site, by Hugo taxonomy.
+# add_terms:
+#   categories: [archive]
+
+slugs:
+  redash: false
+
+# Exceptions for single posts or pages, by their WordPress path.
+# items:
+#   - path: /about/
+#     action: draft            # or skip, or redirect (with to:)
+#   - path: /2010/hello-world/
+#     terms:
+#       categories: {add: [news], remove: [uncategorized]}
+
+# Redirects from outside WordPress.
+# redirects:
+#   exact: {/old-page/: /new-page/}
+#   rules: [{from: '^/blog/(.*)$', to: '/$1'}]
+#   files: [{path: old-urls.tsv, old: old, new: new}]
+#   # For `valjean redirects build`; see the README.
+#   old_urls: [{path: logged-paths.txt}]
+
+# The blog has one author, so the author archive goes to the home page.
+redirects:
+  exact:
+    /author/demo-author/: /
+    /author/demo-author/feed/: /index.xml

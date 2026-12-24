@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ $year := int .Params.year }}
+{{ range (where site.RegularPages "Section" "posts").GroupByDate "2006-01" }}{{ $t := (index .Pages 0).Date }}{{ if eq $t.Year $year }}
+<p><a href="{{ $t.Format "/2006/01/" | relURL }}">{{ $t.Format "January 2006" }}</a> ({{ len .Pages }})</p>{{ end }}{{ end }}
+{{ end }}

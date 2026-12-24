@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ $key := .Title }}
+{{ range (where site.RegularPages "Section" "posts").GroupByDate "2006-01" }}{{ if eq .Key $key }}
+<h1>{{ (index .Pages 0).Date.Format "January 2006" }}</h1>
+{{ partial "posts.html" .Pages }}{{ end }}{{ end }}
+{{ end }}

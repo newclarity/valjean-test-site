@@ -1,0 +1,3 @@
+---
+title: Nemo laboriosam est
+---

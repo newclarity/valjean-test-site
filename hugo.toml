@@ -1,0 +1,13 @@
+baseURL = "https://newclarity.us/"
+title = "Example Blog"
+locale = "en-us"
+
+[pagination]
+  pagerSize = 10
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+# Added by valjean: WordPress permalinks for converted posts.
+[permalinks]
+  posts = "/:year/:month/:contentbasename/"
