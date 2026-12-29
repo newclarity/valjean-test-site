@@ -1,6 +1,6 @@
 body{font:17px/1.6 system-ui,sans-serif;color:#222;background:#fff;margin:0 auto;max-width:46rem;padding:0 1.2rem}
 a{color:#0b5cad}img{max-width:100%;height:auto}
-header{border-bottom:1px solid #ddd;margin:2rem 0;padding-bottom:.6rem}header p{color:#666;margin:.2rem 0;font-size:.9rem}
+header{border-bottom:1px solid #ddd;margin:2rem 0;padding-bottom:.6rem}
 .site{font-size:1.5rem;font-weight:700;color:inherit;text-decoration:none}
 h1,h2,h3{line-height:1.25;overflow-wrap:anywhere}
 .card{border-bottom:1px solid #eee;padding:1rem 0;overflow:hidden}.card h2{margin:0;font-size:1.25rem}
@@ -10,3 +10,4 @@ h1,h2,h3{line-height:1.25;overflow-wrap:anywhere}
 .aligncenter{display:block;margin:1rem auto}.wp-comments{clear:both;border-top:1px solid #ddd;margin-top:2rem}
 .wp-comment-meta{color:#666;font-size:.9rem}.terms{columns:3 10rem}.pages{display:flex;gap:1rem;margin:2rem 0}
 footer{clear:both;border-top:1px solid #ddd;margin:3rem 0 2rem;padding-top:1rem;font-size:.9rem}
+.example{position:sticky;top:0;z-index:9;margin:0;padding:.5rem 1rem;text-align:center;font:700 1rem/1.4 system-ui,sans-serif;color:#111;background:#ffd54a;box-shadow:0 0 0 100vmax #ffd54a;clip-path:inset(0 -100vmax)}.example a{color:#111;text-decoration:underline}html{scroll-padding-top:4rem}

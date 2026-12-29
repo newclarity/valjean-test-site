@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
 {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+<meta name="robots" content="noindex">
 <link rel="canonical" href="{{ .Permalink }}">
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}">{{ end }}
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body>
-<header><a class="site" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-<p>A demonstration blog converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>. The text is filler.</p></header>
+<p class="example">Example site, not a real blog. Converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>.</p>
+<header><a class="site" href="{{ "/" | relURL }}">{{ site.Title }}</a></header>
 <main>{{ block "main" . }}{{ end }}</main>
 <footer><a href="{{ "/categories/" | relURL }}">Categories</a> · <a href="{{ "/tags/" | relURL }}">Tags</a> · <a href="{{ "/index.xml" | relURL }}">Feed</a></footer>
 </body>
