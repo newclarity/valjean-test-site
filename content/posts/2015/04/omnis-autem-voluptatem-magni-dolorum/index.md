@@ -21,9 +21,9 @@ tags:
     - laborum
     - reiciendis-quia
     - voluptatem-repudiandae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 43
-wp_guid: https://newclarity.us/2015/04/23/omnis-autem-voluptatem-magni-dolorum/
+wp_guid: https://blog.newclarity.us/2015/04/23/omnis-autem-voluptatem-magni-dolorum/
 wp_comments: 4
 ---
 

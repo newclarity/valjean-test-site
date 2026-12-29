@@ -9,9 +9,9 @@ tags:
     - eveniet-nihil
     - illum-impedit-quia
     - quo-inventore-eum
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 243
-wp_guid: https://newclarity.us/2015/07/17/consequuntur-quod-est-repellat/
+wp_guid: https://blog.newclarity.us/2015/07/17/consequuntur-quod-est-repellat/
 wp_comments: 2
 ---
 

@@ -12,9 +12,9 @@ tags:
     - ut-et-asperiores
     - vel
     - vel-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 228
-wp_guid: https://newclarity.us/2015/12/04/voluptatem-neque-modi-aut-autem/
+wp_guid: https://blog.newclarity.us/2015/12/04/voluptatem-neque-modi-aut-autem/
 wp_comments: 1
 ---
 

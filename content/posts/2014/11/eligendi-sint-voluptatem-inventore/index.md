@@ -9,9 +9,9 @@ categories:
 tags:
     - maxime
     - voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 473
-wp_guid: https://newclarity.us/2014/11/01/eligendi-sint-voluptatem-inventore/
+wp_guid: https://blog.newclarity.us/2014/11/01/eligendi-sint-voluptatem-inventore/
 wp_comments: 2
 ---
 

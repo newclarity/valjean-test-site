@@ -18,9 +18,9 @@ tags:
     - corrupti-possimus
     - dolorum
     - totam-exercitationem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 828
-wp_guid: https://newclarity.us/2014/11/01/perspiciatis-mollitia-voluptatum-molestiae-non-non-voluptatem/
+wp_guid: https://blog.newclarity.us/2014/11/01/perspiciatis-mollitia-voluptatum-molestiae-non-non-voluptatem/
 wp_comments: 3
 ---
 

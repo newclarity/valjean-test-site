@@ -22,9 +22,9 @@ tags:
     - in-neque
     - tempore
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 76
-wp_guid: https://newclarity.us/2015/01/06/sed-doloremque-tempore-non-inventore-ut-soluta/
+wp_guid: https://blog.newclarity.us/2015/01/06/sed-doloremque-tempore-non-inventore-ut-soluta/
 wp_comments: 5
 ---
 

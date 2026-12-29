@@ -20,9 +20,9 @@ tags:
     - ex
     - laborum
     - voluptatem-quia-fugiat
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 75
-wp_guid: https://newclarity.us/2017/10/11/et-mollitia-fugit-voluptate-voluptatum-qui/
+wp_guid: https://blog.newclarity.us/2017/10/11/et-mollitia-fugit-voluptate-voluptatum-qui/
 wp_comments: 2
 ---
 

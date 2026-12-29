@@ -16,9 +16,9 @@ tags:
     - eos-iure-dolorum
     - officiis-non-quia
     - quod-officia
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 162
-wp_guid: https://newclarity.us/2016/05/21/magnam-omnis-eos-odio-non-est-qui/
+wp_guid: https://blog.newclarity.us/2016/05/21/magnam-omnis-eos-odio-non-est-qui/
 wp_comments: 3
 ---
 

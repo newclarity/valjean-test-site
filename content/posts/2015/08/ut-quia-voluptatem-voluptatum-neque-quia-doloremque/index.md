@@ -19,9 +19,9 @@ tags:
     - dolor-ut
     - in-numquam
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 254
-wp_guid: https://newclarity.us/2015/08/19/ut-quia-voluptatem-voluptatum-neque-quia-doloremque/
+wp_guid: https://blog.newclarity.us/2015/08/19/ut-quia-voluptatem-voluptatum-neque-quia-doloremque/
 wp_comments: 2
 ---
 

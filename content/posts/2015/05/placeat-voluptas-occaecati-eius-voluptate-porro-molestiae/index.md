@@ -14,9 +14,9 @@ tags:
     - ut-id
     - voluptate-qui
     - voluptates-esse
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 270
-wp_guid: https://newclarity.us/2015/05/07/placeat-voluptas-occaecati-eius-voluptate-porro-molestiae/
+wp_guid: https://blog.newclarity.us/2015/05/07/placeat-voluptas-occaecati-eius-voluptate-porro-molestiae/
 wp_comments: 6
 ---
 

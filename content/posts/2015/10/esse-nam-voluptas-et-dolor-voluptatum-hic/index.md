@@ -9,9 +9,9 @@ categories:
 tags:
     - eveniet-nihil
     - reiciendis-delectus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 318
-wp_guid: https://newclarity.us/2015/10/13/esse-nam-voluptas-et-dolor-voluptatum-hic/
+wp_guid: https://blog.newclarity.us/2015/10/13/esse-nam-voluptas-et-dolor-voluptatum-hic/
 wp_comments: 4
 ---
 

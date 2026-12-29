@@ -18,9 +18,9 @@ tags:
     - qui-esse
     - quis-dolore-eveniet
     - vitae-autem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 252
-wp_guid: https://newclarity.us/2015/01/07/facere-veniam-laboriosam-accusantium-dolores-totam-doloribus/
+wp_guid: https://blog.newclarity.us/2015/01/07/facere-veniam-laboriosam-accusantium-dolores-totam-doloribus/
 wp_comments: 1
 ---
 

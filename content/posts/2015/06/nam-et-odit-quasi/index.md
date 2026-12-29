@@ -12,9 +12,9 @@ tags:
     - veniam-aperiam
     - voluptate-accusamus
     - voluptatem-quia-fugiat
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 276
-wp_guid: https://newclarity.us/2015/06/11/nam-et-odit-quasi/
+wp_guid: https://blog.newclarity.us/2015/06/11/nam-et-odit-quasi/
 ---
 
 # Aperiam dolorum perferendis aut placeat provident

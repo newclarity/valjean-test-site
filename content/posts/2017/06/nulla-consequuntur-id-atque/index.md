@@ -11,9 +11,9 @@ tags:
     - dolores-enim
     - impedit-autem
     - totam-nesciunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 304
-wp_guid: https://newclarity.us/2017/06/27/nulla-consequuntur-id-atque/
+wp_guid: https://blog.newclarity.us/2017/06/27/nulla-consequuntur-id-atque/
 wp_comments: 1
 ---
 

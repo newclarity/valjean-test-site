@@ -9,9 +9,9 @@ tags:
     - atque-deleniti
     - neque
     - ut-sit-a
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3215
-wp_guid: https://newclarity.us/2014/11/01/quod-nisi-quos-asperiores-repellat-cupiditate-corrupti/
+wp_guid: https://blog.newclarity.us/2014/11/01/quod-nisi-quos-asperiores-repellat-cupiditate-corrupti/
 wp_comments: 1
 ---
 

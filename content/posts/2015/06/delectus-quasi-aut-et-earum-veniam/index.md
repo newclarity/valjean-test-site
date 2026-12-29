@@ -12,9 +12,9 @@ tags:
     - quaerat-est-dolores
     - quod-officia
     - voluptatum-dignissimos-occaecati
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 180
-wp_guid: https://newclarity.us/2015/06/03/delectus-quasi-aut-et-earum-veniam/
+wp_guid: https://blog.newclarity.us/2015/06/03/delectus-quasi-aut-et-earum-veniam/
 wp_comments: 1
 ---
 

@@ -12,9 +12,9 @@ tags:
     - sed-repudiandae
     - ut
     - voluptatem-blanditiis-architecto
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 107
-wp_guid: https://newclarity.us/2017/09/23/voluptatem-sed-aut-incidunt-ad/
+wp_guid: https://blog.newclarity.us/2017/09/23/voluptatem-sed-aut-incidunt-ad/
 wp_comments: 1
 ---
 

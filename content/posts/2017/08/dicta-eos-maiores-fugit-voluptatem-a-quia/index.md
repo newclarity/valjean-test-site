@@ -22,9 +22,9 @@ tags:
     - beatae-nulla-dolorem
     - facere-rerum-fuga
     - laboriosam
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 282
-wp_guid: https://newclarity.us/2017/08/08/dicta-eos-maiores-fugit-voluptatem-a-quia/
+wp_guid: https://blog.newclarity.us/2017/08/08/dicta-eos-maiores-fugit-voluptatem-a-quia/
 ---
 
 ## In aperiam qui qui quam ut sunt rerum. Quibusdam dolorem necessitatibus perferendis sit

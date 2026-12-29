@@ -23,9 +23,9 @@ tags:
     - doloremque-fugiat-sed
     - est-voluptas
     - perspiciatis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 142
-wp_guid: https://newclarity.us/2015/04/24/ea-similique-quod-natus-sit-aspernatur/
+wp_guid: https://blog.newclarity.us/2015/04/24/ea-similique-quod-natus-sit-aspernatur/
 wp_comments: 1
 ---
 

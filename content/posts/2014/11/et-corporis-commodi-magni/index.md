@@ -17,9 +17,9 @@ categories:
 tags:
     - et-aliquam-illo
     - occaecati
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3843
-wp_guid: https://newclarity.us/2014/11/01/et-corporis-commodi-magni/
+wp_guid: https://blog.newclarity.us/2014/11/01/et-corporis-commodi-magni/
 ---
 
 ### Facilis eius sit et error labore dolor aperiam. Iure eum quo expedita ut. Reiciendis hic ut assumenda alias eum. Et consectetur beatae mollitia quia a voluptatem

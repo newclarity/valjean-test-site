@@ -14,9 +14,9 @@ tags:
     - assumenda-officia-ad
     - dolores
     - id
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 8
-wp_guid: https://newclarity.us/2017/01/27/consequatur-vitae-ullam-ex-a-ex/
+wp_guid: https://blog.newclarity.us/2017/01/27/consequatur-vitae-ullam-ex-a-ex/
 wp_comments: 1
 ---
 

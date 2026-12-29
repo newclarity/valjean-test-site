@@ -23,9 +23,9 @@ categories:
 tags:
     - eius-libero-dolores
     - id
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 306
-wp_guid: https://newclarity.us/2016/06/12/porro-saepe-error-accusantium-ipsa/
+wp_guid: https://blog.newclarity.us/2016/06/12/porro-saepe-error-accusantium-ipsa/
 wp_comments: 5
 ---
 

@@ -19,9 +19,9 @@ tags:
     - ex
     - in
     - velit
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 82
-wp_guid: https://newclarity.us/2016/01/29/non-perspiciatis-consequuntur-non-in/
+wp_guid: https://blog.newclarity.us/2016/01/29/non-perspiciatis-consequuntur-non-in/
 wp_comments: 6
 ---
 

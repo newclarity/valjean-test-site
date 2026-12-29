@@ -8,9 +8,9 @@ categories:
 tags:
     - esse-pariatur-blanditiis
     - laborum-omnis-id
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1216
-wp_guid: https://newclarity.us/2014/11/01/aliquam-ea-velit-soluta/
+wp_guid: https://blog.newclarity.us/2014/11/01/aliquam-ea-velit-soluta/
 wp_comments: 5
 ---
 

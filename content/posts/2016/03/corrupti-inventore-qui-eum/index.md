@@ -12,9 +12,9 @@ tags:
     - molestias-doloribus
     - quo-voluptas
     - vitae-quae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 222
-wp_guid: https://newclarity.us/2016/03/19/corrupti-inventore-qui-eum/
+wp_guid: https://blog.newclarity.us/2016/03/19/corrupti-inventore-qui-eum/
 wp_comments: 6
 ---
 

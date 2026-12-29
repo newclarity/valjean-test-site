@@ -22,9 +22,9 @@ tags:
     - in
     - quod-officia
     - vel-voluptates-tempora
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 198
-wp_guid: https://newclarity.us/2015/07/02/ea-facere-sint-et-adipisci/
+wp_guid: https://blog.newclarity.us/2015/07/02/ea-facere-sint-et-adipisci/
 wp_comments: 3
 ---
 

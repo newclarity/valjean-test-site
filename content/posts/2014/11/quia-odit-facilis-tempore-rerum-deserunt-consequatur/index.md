@@ -12,9 +12,9 @@ categories:
 tags:
     - debitis-et
     - quia-est
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 413
-wp_guid: https://newclarity.us/2014/11/01/quia-odit-facilis-tempore-rerum-deserunt-consequatur/
+wp_guid: https://blog.newclarity.us/2014/11/01/quia-odit-facilis-tempore-rerum-deserunt-consequatur/
 wp_comments: 1
 ---
 

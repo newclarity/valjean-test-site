@@ -11,9 +11,9 @@ tags:
     - doloribus-accusamus-magni
     - dolorum-non
     - et-aliquam-illo
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 128
-wp_guid: https://newclarity.us/2015/11/03/eum-expedita-reiciendis-in/
+wp_guid: https://blog.newclarity.us/2015/11/03/eum-expedita-reiciendis-in/
 wp_comments: 4
 ---
 

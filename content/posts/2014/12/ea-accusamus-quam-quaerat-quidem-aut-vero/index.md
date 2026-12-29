@@ -11,9 +11,9 @@ tags:
     - neque
     - rerum-maiores
     - sed-repudiandae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 50
-wp_guid: https://newclarity.us/2014/12/15/ea-accusamus-quam-quaerat-quidem-aut-vero/
+wp_guid: https://blog.newclarity.us/2014/12/15/ea-accusamus-quam-quaerat-quidem-aut-vero/
 wp_comments: 2
 ---
 

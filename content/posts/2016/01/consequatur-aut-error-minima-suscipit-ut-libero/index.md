@@ -11,9 +11,9 @@ tags:
     - esse-ducimus-voluptatem
     - perspiciatis
     - ut-explicabo
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 172
-wp_guid: https://newclarity.us/2016/01/11/consequatur-aut-error-minima-suscipit-ut-libero/
+wp_guid: https://blog.newclarity.us/2016/01/11/consequatur-aut-error-minima-suscipit-ut-libero/
 wp_comments: 4
 ---
 

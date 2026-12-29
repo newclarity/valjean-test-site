@@ -12,9 +12,9 @@ categories:
 tags:
     - animi-consequatur-quia
     - debitis-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2140
-wp_guid: https://newclarity.us/2014/11/01/officiis-optio-non-omnis-illo-voluptas-illo/
+wp_guid: https://blog.newclarity.us/2014/11/01/officiis-optio-non-omnis-illo-voluptas-illo/
 wp_comments: 2
 ---
 

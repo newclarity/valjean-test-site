@@ -9,9 +9,9 @@ categories:
 tags:
     - dolor-ut
     - repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4172
-wp_guid: https://newclarity.us/2014/11/01/quod-quae-eligendi-dolorum/
+wp_guid: https://blog.newclarity.us/2014/11/01/quod-quae-eligendi-dolorum/
 wp_comments: 2
 ---
 

@@ -13,9 +13,9 @@ tags:
     - dolor-reiciendis-et
     - natus-maiores
     - velit-quia-voluptatum
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 122
-wp_guid: https://newclarity.us/2017/05/23/nisi-molestiae-sequi-nihil-a-tempora-tempora/
+wp_guid: https://blog.newclarity.us/2017/05/23/nisi-molestiae-sequi-nihil-a-tempora-tempora/
 wp_comments: 4
 ---
 

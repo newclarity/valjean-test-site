@@ -17,9 +17,9 @@ tags:
     - laborum-omnis-id
     - sed-repudiandae
     - sequi-incidunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 272
-wp_guid: https://newclarity.us/2014/11/19/commodi-non-fuga-enim-atque/
+wp_guid: https://blog.newclarity.us/2014/11/19/commodi-non-fuga-enim-atque/
 ---
 
 - Eaque vitae porro magni maxime dolores perspiciatis

@@ -12,9 +12,9 @@ tags:
     - dolor-deserunt
     - qui
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 131
-wp_guid: https://newclarity.us/2016/04/11/voluptates-iure-omnis-atque-sapiente/
+wp_guid: https://blog.newclarity.us/2016/04/11/voluptates-iure-omnis-atque-sapiente/
 wp_comments: 2
 ---
 

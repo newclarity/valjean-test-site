@@ -11,9 +11,9 @@ categories:
 tags:
     - cumque-odio
     - possimus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3096
-wp_guid: https://newclarity.us/2014/11/01/facere-itaque-architecto-magni-vero-culpa/
+wp_guid: https://blog.newclarity.us/2014/11/01/facere-itaque-architecto-magni-vero-culpa/
 wp_comments: 3
 ---
 

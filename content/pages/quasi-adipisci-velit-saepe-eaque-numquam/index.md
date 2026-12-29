@@ -16,9 +16,9 @@ summary: |-
     Aut aut architecto tempora qui sunt quae tenetur ipsam voluptate id earum dolor eos voluptatem voluptatem saepe illum quisquam modi eum optio nam et reiciendis saepe ducimus dicta repudiandae dolores aliquid et voluptatibus sint corporis veniam eligendi consequuntur quia aperiam assumenda consequatur facilis natus illum nemo hic temporibus libero et voluptate excepturi voluptas sed dolore distinctio eum dolor molestiae debitis voluptatem libero iusto iure vel itaque ut accusantium aut minus necessitatibus error qui nemo et deleniti dolores error qui eum consequatur.
 images:
     - /wp-content/uploads/2017/11/53c78bc4-55d5-3a27-b260-068484b6150d.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4998
-wp_guid: https://newclarity.us/quasi-adipisci-velit-saepe-eaque-numquam/
+wp_guid: https://blog.newclarity.us/quasi-adipisci-velit-saepe-eaque-numquam/
 wp_type: page
 ---
 

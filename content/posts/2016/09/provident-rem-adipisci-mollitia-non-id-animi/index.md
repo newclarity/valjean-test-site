@@ -15,9 +15,9 @@ tags:
     - quaerat-omnis-debitis
     - vitae-autem
     - voluptate-accusamus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 45
-wp_guid: https://newclarity.us/2016/09/25/provident-rem-adipisci-mollitia-non-id-animi/
+wp_guid: https://blog.newclarity.us/2016/09/25/provident-rem-adipisci-mollitia-non-id-animi/
 wp_comments: 2
 ---
 

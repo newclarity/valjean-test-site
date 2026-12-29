@@ -26,9 +26,9 @@ tags:
     - libero
     - perspiciatis-nihil-voluptatem
     - placeat-minus-molestiae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1782
-wp_guid: https://newclarity.us/2014/11/01/nihil-consequatur-voluptas-quo-sit-asperiores-et/
+wp_guid: https://blog.newclarity.us/2014/11/01/nihil-consequatur-voluptas-quo-sit-asperiores-et/
 wp_comments: 4
 ---
 

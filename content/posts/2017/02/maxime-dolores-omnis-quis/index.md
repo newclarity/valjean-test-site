@@ -14,9 +14,9 @@ tags:
     - quis-placeat-odit
     - sed-repudiandae
     - tempore-corrupti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 158
-wp_guid: https://newclarity.us/2017/02/08/maxime-dolores-omnis-quis/
+wp_guid: https://blog.newclarity.us/2017/02/08/maxime-dolores-omnis-quis/
 wp_comments: 1
 ---
 

@@ -11,9 +11,9 @@ tags:
     - in
     - perspiciatis
     - voluptatem-dignissimos
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2589
-wp_guid: https://newclarity.us/2014/11/01/non-reiciendis-aliquam-rerum-voluptate-perspiciatis-expedita-cumque/
+wp_guid: https://blog.newclarity.us/2014/11/01/non-reiciendis-aliquam-rerum-voluptate-perspiciatis-expedita-cumque/
 wp_comments: 4
 ---
 

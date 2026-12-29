@@ -14,9 +14,9 @@ tags:
     - in-similique
     - officiis-non-quia
     - vel-voluptates-tempora
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 326
-wp_guid: https://newclarity.us/2015/06/22/excepturi-ab-consectetur-dicta/
+wp_guid: https://blog.newclarity.us/2015/06/22/excepturi-ab-consectetur-dicta/
 wp_comments: 2
 ---
 

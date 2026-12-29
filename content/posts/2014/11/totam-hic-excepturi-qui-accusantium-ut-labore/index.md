@@ -8,9 +8,9 @@ categories:
 tags:
     - a-excepturi
     - fugiat-explicabo-consequuntur
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2649
-wp_guid: https://newclarity.us/2014/11/01/totam-hic-excepturi-qui-accusantium-ut-labore/
+wp_guid: https://blog.newclarity.us/2014/11/01/totam-hic-excepturi-qui-accusantium-ut-labore/
 wp_comments: 3
 ---
 

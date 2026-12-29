@@ -18,9 +18,9 @@ categories:
 tags:
     - natus-maiores
     - sunt-voluptatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4531
-wp_guid: https://newclarity.us/2014/11/01/porro-qui-libero-repudiandae-velit-id-autem/
+wp_guid: https://blog.newclarity.us/2014/11/01/porro-qui-libero-repudiandae-velit-id-autem/
 wp_comments: 2
 ---
 

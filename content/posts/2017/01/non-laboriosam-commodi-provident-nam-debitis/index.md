@@ -23,9 +23,9 @@ tags:
     - magnam-quia
     - maxime
     - nihil
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 268
-wp_guid: https://newclarity.us/2017/01/29/non-laboriosam-commodi-provident-nam-debitis/
+wp_guid: https://blog.newclarity.us/2017/01/29/non-laboriosam-commodi-provident-nam-debitis/
 wp_comments: 1
 ---
 

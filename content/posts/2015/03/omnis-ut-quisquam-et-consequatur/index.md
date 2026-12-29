@@ -17,9 +17,9 @@ tags:
     - reiciendis-aut
     - rem-quia
     - sunt-nisi
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 117
-wp_guid: https://newclarity.us/2015/03/22/omnis-ut-quisquam-et-consequatur/
+wp_guid: https://blog.newclarity.us/2015/03/22/omnis-ut-quisquam-et-consequatur/
 ---
 
 - Tempore veniam

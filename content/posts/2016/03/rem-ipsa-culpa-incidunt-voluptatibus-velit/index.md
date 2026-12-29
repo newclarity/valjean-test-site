@@ -14,9 +14,9 @@ tags:
     - quisquam-rem
     - ut-vitae
     - velit-quia-voluptatum
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 237
-wp_guid: https://newclarity.us/2016/03/14/rem-ipsa-culpa-incidunt-voluptatibus-velit/
+wp_guid: https://blog.newclarity.us/2016/03/14/rem-ipsa-culpa-incidunt-voluptatibus-velit/
 wp_comments: 3
 ---
 

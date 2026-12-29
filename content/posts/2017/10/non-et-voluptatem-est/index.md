@@ -12,9 +12,9 @@ tags:
     - quo-inventore-eum
     - voluptas
     - voluptatem-repudiandae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 88
-wp_guid: https://newclarity.us/2017/10/11/non-et-voluptatem-est/
+wp_guid: https://blog.newclarity.us/2017/10/11/non-et-voluptatem-est/
 wp_comments: 6
 ---
 

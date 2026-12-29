@@ -10,9 +10,9 @@ categories:
 tags:
     - in-neque
     - rem-quia
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 16
-wp_guid: https://newclarity.us/2015/12/16/adipisci-est-non-error/
+wp_guid: https://blog.newclarity.us/2015/12/16/adipisci-est-non-error/
 wp_comments: 7
 ---
 

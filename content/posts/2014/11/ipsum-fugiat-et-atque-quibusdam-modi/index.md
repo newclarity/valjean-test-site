@@ -15,9 +15,9 @@ categories:
 tags:
     - aut-enim
     - sequi-incidunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1871
-wp_guid: https://newclarity.us/2014/11/01/ipsum-fugiat-et-atque-quibusdam-modi/
+wp_guid: https://blog.newclarity.us/2014/11/01/ipsum-fugiat-et-atque-quibusdam-modi/
 wp_comments: 3
 ---
 

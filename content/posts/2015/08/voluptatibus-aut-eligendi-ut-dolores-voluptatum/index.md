@@ -13,9 +13,9 @@ tags:
     - asperiores-magnam
     - explicabo-necessitatibus
     - impedit-autem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 294
-wp_guid: https://newclarity.us/2015/08/18/voluptatibus-aut-eligendi-ut-dolores-voluptatum/
+wp_guid: https://blog.newclarity.us/2015/08/18/voluptatibus-aut-eligendi-ut-dolores-voluptatum/
 wp_comments: 3
 ---
 

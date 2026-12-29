@@ -14,9 +14,9 @@ tags:
     - est-aut
     - voluptatem-in-officiis
     - voluptatem-quia-fugiat
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 109
-wp_guid: https://newclarity.us/2016/04/20/alias-consequatur-ut-nobis/
+wp_guid: https://blog.newclarity.us/2016/04/20/alias-consequatur-ut-nobis/
 wp_comments: 3
 ---
 

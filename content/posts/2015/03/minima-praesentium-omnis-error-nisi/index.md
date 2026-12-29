@@ -11,9 +11,9 @@ categories:
 tags:
     - consequatur-dolorem
     - quis-dolore-eveniet
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 196
-wp_guid: https://newclarity.us/2015/03/01/minima-praesentium-omnis-error-nisi/
+wp_guid: https://blog.newclarity.us/2015/03/01/minima-praesentium-omnis-error-nisi/
 wp_comments: 2
 ---
 

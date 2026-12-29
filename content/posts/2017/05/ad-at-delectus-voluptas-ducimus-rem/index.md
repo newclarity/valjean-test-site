@@ -15,9 +15,9 @@ tags:
     - et-molestiae
     - laboriosam
     - officiis-magnam
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 298
-wp_guid: https://newclarity.us/2017/05/24/ad-at-delectus-voluptas-ducimus-rem/
+wp_guid: https://blog.newclarity.us/2017/05/24/ad-at-delectus-voluptas-ducimus-rem/
 wp_comments: 3
 ---
 

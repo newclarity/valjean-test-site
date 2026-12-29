@@ -17,9 +17,9 @@ tags:
     - dolores-necessitatibus-ullam
     - illum-dolorem-sint
     - reiciendis-delectus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 184
-wp_guid: https://newclarity.us/2017/02/09/odit-ea-voluptas-aspernatur-assumenda-facere-voluptates/
+wp_guid: https://blog.newclarity.us/2017/02/09/odit-ea-voluptas-aspernatur-assumenda-facere-voluptates/
 ---
 
 1. Praesentium

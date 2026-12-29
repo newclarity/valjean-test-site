@@ -11,9 +11,9 @@ categories:
 tags:
     - corrupti-possimus
     - ex
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 917
-wp_guid: https://newclarity.us/2014/11/01/consectetur-illo-debitis-et/
+wp_guid: https://blog.newclarity.us/2014/11/01/consectetur-illo-debitis-et/
 wp_comments: 5
 ---
 

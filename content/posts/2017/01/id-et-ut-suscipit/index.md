@@ -14,9 +14,9 @@ categories:
 tags:
     - aut
     - repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 140
-wp_guid: https://newclarity.us/2017/01/09/id-et-ut-suscipit/
+wp_guid: https://blog.newclarity.us/2017/01/09/id-et-ut-suscipit/
 wp_comments: 2
 ---
 

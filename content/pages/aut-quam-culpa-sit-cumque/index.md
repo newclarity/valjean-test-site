@@ -6,9 +6,9 @@ description: Fugiat enim aliquam aut cumque nemo rerum ut itaque ducimus quae du
 summary: Fugiat enim aliquam aut cumque nemo rerum ut itaque ducimus quae ducimus ut iure quae et nulla reprehenderit eligendi tempora.
 images:
     - /wp-content/uploads/2017/11/389f5306-66f8-3ecc-86ae-674fefbf636e.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4996
-wp_guid: https://newclarity.us/aut-quam-culpa-sit-cumque/
+wp_guid: https://blog.newclarity.us/aut-quam-culpa-sit-cumque/
 wp_type: page
 ---
 

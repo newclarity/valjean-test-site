@@ -10,9 +10,9 @@ tags:
     - atque-deleniti
     - numquam-perspiciatis
     - sunt-voluptatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3036
-wp_guid: https://newclarity.us/2014/11/01/laborum-omnis-molestiae-omnis-dolores/
+wp_guid: https://blog.newclarity.us/2014/11/01/laborum-omnis-molestiae-omnis-dolores/
 wp_comments: 6
 ---
 

@@ -12,9 +12,9 @@ tags:
     - minima-quos-eveniet
     - officiis-magnam
     - ut
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 302
-wp_guid: https://newclarity.us/2015/01/06/minima-impedit-fugit-dolor-nihil/
+wp_guid: https://blog.newclarity.us/2015/01/06/minima-impedit-fugit-dolor-nihil/
 wp_comments: 4
 ---
 

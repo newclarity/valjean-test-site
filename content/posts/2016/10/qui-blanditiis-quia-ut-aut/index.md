@@ -17,9 +17,9 @@ tags:
     - ut-quas
     - vel-voluptates-tempora
     - voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 320
-wp_guid: https://newclarity.us/2016/10/29/qui-blanditiis-quia-ut-aut/
+wp_guid: https://blog.newclarity.us/2016/10/29/qui-blanditiis-quia-ut-aut/
 wp_comments: 1
 ---
 

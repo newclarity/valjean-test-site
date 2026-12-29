@@ -12,9 +12,9 @@ tags:
     - quo-inventore-eum
     - totam-exercitationem
     - voluptatem-repudiandae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 266
-wp_guid: https://newclarity.us/2017/06/01/atque-non-quae-est/
+wp_guid: https://blog.newclarity.us/2017/06/01/atque-non-quae-est/
 wp_comments: 5
 ---
 

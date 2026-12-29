@@ -13,9 +13,9 @@ tags:
     - et-molestiae
     - non-voluptatibus-facere
     - voluptatem-facere
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 156
-wp_guid: https://newclarity.us/2016/11/08/eos-illo-consequuntur-debitis-fuga/
+wp_guid: https://blog.newclarity.us/2016/11/08/eos-illo-consequuntur-debitis-fuga/
 wp_comments: 4
 ---
 

@@ -9,9 +9,9 @@ tags:
     - earum-est
     - et-cumque-a
     - repellat-ea
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 250
-wp_guid: https://newclarity.us/2015/07/14/earum-non-magnam-illum/
+wp_guid: https://blog.newclarity.us/2015/07/14/earum-non-magnam-illum/
 ---
 
 ## Quod eum perspiciatis quasi ipsum. Sint esse adipisci a at. Rerum commodi consequatur iusto cum id eum recusandae

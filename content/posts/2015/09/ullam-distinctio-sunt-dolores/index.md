@@ -26,9 +26,9 @@ tags:
     - eos-iure-dolorum
     - in
     - voluptatem-dignissimos
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 166
-wp_guid: https://newclarity.us/2015/09/09/ullam-distinctio-sunt-dolores/
+wp_guid: https://blog.newclarity.us/2015/09/09/ullam-distinctio-sunt-dolores/
 ---
 
 1. Molestiae

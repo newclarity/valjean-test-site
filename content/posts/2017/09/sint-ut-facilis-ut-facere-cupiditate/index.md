@@ -15,9 +15,9 @@ tags:
     - ad-repudiandae-dolores
     - neque
     - quo-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 316
-wp_guid: https://newclarity.us/2017/09/09/sint-ut-facilis-ut-facere-cupiditate/
+wp_guid: https://blog.newclarity.us/2017/09/09/sint-ut-facilis-ut-facere-cupiditate/
 wp_comments: 2
 ---
 

@@ -9,9 +9,9 @@ tags:
     - sequi-incidunt
     - sunt-voluptatibus
     - voluptas-velit-voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 115
-wp_guid: https://newclarity.us/2017/03/12/odit-maiores-quo-excepturi-commodi-eius-aspernatur/
+wp_guid: https://blog.newclarity.us/2017/03/12/odit-maiores-quo-excepturi-commodi-eius-aspernatur/
 wp_comments: 3
 ---
 

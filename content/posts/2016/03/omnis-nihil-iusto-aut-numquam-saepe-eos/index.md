@@ -10,9 +10,9 @@ categories:
 tags:
     - aut-enim
     - esse-qui-corrupti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 214
-wp_guid: https://newclarity.us/2016/03/15/omnis-nihil-iusto-aut-numquam-saepe-eos/
+wp_guid: https://blog.newclarity.us/2016/03/15/omnis-nihil-iusto-aut-numquam-saepe-eos/
 wp_comments: 2
 ---
 

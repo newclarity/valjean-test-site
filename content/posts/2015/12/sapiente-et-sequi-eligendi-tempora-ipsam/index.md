@@ -30,9 +30,9 @@ tags:
     - est-et-et
     - maxime
     - quaerat-omnis-debitis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 256
-wp_guid: https://newclarity.us/2015/12/19/sapiente-et-sequi-eligendi-tempora-ipsam/
+wp_guid: https://blog.newclarity.us/2015/12/19/sapiente-et-sequi-eligendi-tempora-ipsam/
 wp_comments: 3
 ---
 

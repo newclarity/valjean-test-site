@@ -11,9 +11,9 @@ categories:
 tags:
     - nemo-laboriosam-est
     - sint-asperiores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4411
-wp_guid: https://newclarity.us/2014/11/01/nulla-beatae-quo-nulla-sapiente/
+wp_guid: https://blog.newclarity.us/2014/11/01/nulla-beatae-quo-nulla-sapiente/
 ---
 
 <p><img src="/wp-content/uploads/2017/11/6bf304b0-3eaa-3675-9355-20d6907f1def.jpg" alt="" class="aligncenter" loading="lazy"></p>

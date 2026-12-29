@@ -27,9 +27,9 @@ tags:
     - quae-veritatis
     - repellendus-cumque
     - voluptatem-in-officiis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 178
-wp_guid: https://newclarity.us/2016/09/09/consequatur-nesciunt-rerum-explicabo-deserunt-voluptatum-est/
+wp_guid: https://blog.newclarity.us/2016/09/09/consequatur-nesciunt-rerum-explicabo-deserunt-voluptatum-est/
 wp_comments: 6
 ---
 

@@ -10,9 +10,9 @@ tags:
     - aliquid-inventore
     - dolor-vero
     - sed-repudiandae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2559
-wp_guid: https://newclarity.us/2014/11/01/itaque-fuga-quaerat-quia-maxime-quis/
+wp_guid: https://blog.newclarity.us/2014/11/01/itaque-fuga-quaerat-quia-maxime-quis/
 wp_comments: 5
 ---
 

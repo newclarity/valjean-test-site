@@ -12,9 +12,9 @@ tags:
     - quaerat-omnis-debitis
     - quisquam-rem
     - quo-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 101
-wp_guid: https://newclarity.us/2017/05/19/quo-mollitia-minus-necessitatibus/
+wp_guid: https://blog.newclarity.us/2017/05/19/quo-mollitia-minus-necessitatibus/
 wp_comments: 5
 ---
 

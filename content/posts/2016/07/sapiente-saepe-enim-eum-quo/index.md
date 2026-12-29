@@ -13,9 +13,9 @@ tags:
     - laudantium-aut
     - minus
     - non-sapiente
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 296
-wp_guid: https://newclarity.us/2016/07/09/sapiente-saepe-enim-eum-quo/
+wp_guid: https://blog.newclarity.us/2016/07/09/sapiente-saepe-enim-eum-quo/
 wp_comments: 2
 ---
 

@@ -23,9 +23,9 @@ tags:
     - sint-asperiores
     - velit-quia-voluptatum
     - voluptate-accusamus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 134
-wp_guid: https://newclarity.us/2015/12/26/enim-delectus-quis-dignissimos/
+wp_guid: https://blog.newclarity.us/2015/12/26/enim-delectus-quis-dignissimos/
 wp_comments: 1
 ---
 

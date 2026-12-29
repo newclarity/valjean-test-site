@@ -16,9 +16,9 @@ tags:
     - illum-dolorem-sint
     - necessitatibus-et
     - quis-placeat-odit
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 73
-wp_guid: https://newclarity.us/2016/02/09/unde-est-sed-quisquam/
+wp_guid: https://blog.newclarity.us/2016/02/09/unde-est-sed-quisquam/
 ---
 
 1. Libero consequuntur

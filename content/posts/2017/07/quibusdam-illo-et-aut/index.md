@@ -9,9 +9,9 @@ tags:
     - aliquam-sunt
     - eveniet-nihil
     - quia-est
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 48
-wp_guid: https://newclarity.us/2017/07/10/quibusdam-illo-et-aut/
+wp_guid: https://blog.newclarity.us/2017/07/10/quibusdam-illo-et-aut/
 wp_comments: 1
 ---
 

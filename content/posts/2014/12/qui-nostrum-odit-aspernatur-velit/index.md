@@ -21,9 +21,9 @@ tags:
     - consequuntur-at
     - cumque-possimus
     - doloremque-fugiat-sed
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 136
-wp_guid: https://newclarity.us/2014/12/23/qui-nostrum-odit-aspernatur-velit/
+wp_guid: https://blog.newclarity.us/2014/12/23/qui-nostrum-odit-aspernatur-velit/
 wp_comments: 1
 ---
 

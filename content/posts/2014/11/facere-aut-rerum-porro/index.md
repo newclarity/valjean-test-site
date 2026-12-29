@@ -21,9 +21,9 @@ categories:
 tags:
     - officiis-non-quia
     - veritatis-est-repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2379
-wp_guid: https://newclarity.us/2014/11/01/facere-aut-rerum-porro/
+wp_guid: https://blog.newclarity.us/2014/11/01/facere-aut-rerum-porro/
 wp_comments: 4
 ---
 

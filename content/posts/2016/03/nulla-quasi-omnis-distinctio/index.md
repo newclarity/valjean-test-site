@@ -15,9 +15,9 @@ tags:
     - sed-repudiandae
     - sint-asperiores
     - ut-explicabo
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 182
-wp_guid: https://newclarity.us/2016/03/18/nulla-quasi-omnis-distinctio/
+wp_guid: https://blog.newclarity.us/2016/03/18/nulla-quasi-omnis-distinctio/
 wp_comments: 1
 ---
 

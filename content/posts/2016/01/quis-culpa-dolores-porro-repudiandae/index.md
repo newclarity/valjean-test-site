@@ -18,9 +18,9 @@ tags:
     - in
     - magnam-quia
     - quaerat-est-dolores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 220
-wp_guid: https://newclarity.us/2016/01/31/quis-culpa-dolores-porro-repudiandae/
+wp_guid: https://blog.newclarity.us/2016/01/31/quis-culpa-dolores-porro-repudiandae/
 wp_comments: 2
 ---
 

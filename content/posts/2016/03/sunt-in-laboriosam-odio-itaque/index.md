@@ -23,9 +23,9 @@ tags:
     - ipsa-aut
     - occaecati
     - sint-asperiores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 95
-wp_guid: https://newclarity.us/2016/03/10/sunt-in-laboriosam-odio-itaque/
+wp_guid: https://blog.newclarity.us/2016/03/10/sunt-in-laboriosam-odio-itaque/
 ---
 
 <p><img src="/wp-content/uploads/2017/11/d7b2f403-e9e3-3ae0-b843-f0e8035ad9b7.jpg" alt="" class="alignright" loading="lazy"></p>

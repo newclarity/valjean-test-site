@@ -13,9 +13,9 @@ categories:
 tags:
     - dolores-necessitatibus-ullam
     - reiciendis-aut
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 292
-wp_guid: https://newclarity.us/2016/03/13/consequatur-nesciunt-harum-sapiente-beatae-quibusdam-maiores/
+wp_guid: https://blog.newclarity.us/2016/03/13/consequatur-nesciunt-harum-sapiente-beatae-quibusdam-maiores/
 wp_comments: 2
 ---
 

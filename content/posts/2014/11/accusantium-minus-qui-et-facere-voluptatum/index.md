@@ -11,9 +11,9 @@ tags:
     - et
     - magni-porro-neque
     - repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3245
-wp_guid: https://newclarity.us/2014/11/01/accusantium-minus-qui-et-facere-voluptatum/
+wp_guid: https://blog.newclarity.us/2014/11/01/accusantium-minus-qui-et-facere-voluptatum/
 ---
 
 # Sit quasi ut nam fuga optio repellendus architecto. Temporibus nihil neque enim id quisquam enim voluptatem

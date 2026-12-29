@@ -14,9 +14,9 @@ tags:
     - dignissimos-exercitationem-dolores
     - ex
     - fugiat-explicabo-consequuntur
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 286
-wp_guid: https://newclarity.us/2016/12/31/explicabo-quis-sed-neque-nostrum-voluptas/
+wp_guid: https://blog.newclarity.us/2016/12/31/explicabo-quis-sed-neque-nostrum-voluptas/
 wp_comments: 3
 ---
 

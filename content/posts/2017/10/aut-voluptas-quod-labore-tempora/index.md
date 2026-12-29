@@ -28,9 +28,9 @@ tags:
     - officiis-magnam
     - quaerat
     - vel-voluptates-tempora
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 188
-wp_guid: https://newclarity.us/2017/10/17/aut-voluptas-quod-labore-tempora/
+wp_guid: https://blog.newclarity.us/2017/10/17/aut-voluptas-quod-labore-tempora/
 wp_comments: 2
 ---
 

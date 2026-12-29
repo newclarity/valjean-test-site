@@ -12,9 +12,9 @@ tags:
     - aut-excepturi
     - maxime
     - reiciendis-delectus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2827
-wp_guid: https://newclarity.us/2014/11/01/doloremque-quo-nobis-dolorem-doloribus-dolores-consequatur/
+wp_guid: https://blog.newclarity.us/2014/11/01/doloremque-quo-nobis-dolorem-doloribus-dolores-consequatur/
 wp_comments: 3
 ---
 

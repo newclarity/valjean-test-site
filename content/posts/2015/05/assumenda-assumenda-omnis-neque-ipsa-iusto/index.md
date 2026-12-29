@@ -12,9 +12,9 @@ tags:
     - quo-voluptas
     - velit-porro
     - voluptatem-facere
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 132
-wp_guid: https://newclarity.us/2015/05/15/assumenda-assumenda-omnis-neque-ipsa-iusto/
+wp_guid: https://blog.newclarity.us/2015/05/15/assumenda-assumenda-omnis-neque-ipsa-iusto/
 wp_comments: 4
 ---
 

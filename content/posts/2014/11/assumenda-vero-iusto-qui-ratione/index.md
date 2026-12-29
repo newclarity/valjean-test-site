@@ -13,9 +13,9 @@ tags:
     - itaque-eligendi
     - vel-natus
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1333
-wp_guid: https://newclarity.us/2014/11/01/assumenda-vero-iusto-qui-ratione/
+wp_guid: https://blog.newclarity.us/2014/11/01/assumenda-vero-iusto-qui-ratione/
 wp_comments: 1
 ---
 

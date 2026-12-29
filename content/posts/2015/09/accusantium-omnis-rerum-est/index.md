@@ -11,9 +11,9 @@ tags:
     - sed-repudiandae
     - vel-natus
     - voluptas-velit-voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 174
-wp_guid: https://newclarity.us/2015/09/29/accusantium-omnis-rerum-est/
+wp_guid: https://blog.newclarity.us/2015/09/29/accusantium-omnis-rerum-est/
 wp_comments: 2
 ---
 

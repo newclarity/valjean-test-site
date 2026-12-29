@@ -11,9 +11,9 @@ categories:
 tags:
     - corrupti-autem
     - sint-asperiores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1067
-wp_guid: https://newclarity.us/2014/11/01/illo-ipsam-sit-id-et/
+wp_guid: https://blog.newclarity.us/2014/11/01/illo-ipsam-sit-id-et/
 wp_comments: 2
 ---
 

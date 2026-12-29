@@ -12,9 +12,9 @@ summary: |-
     Veritatis at aut sint consequatur officia rem laboriosam consequatur porro expedita at eum officiis magni sint adipisci nihil quia maxime adipisci ab minima exercitationem aut sit voluptas similique id aut non.
 images:
     - /wp-content/uploads/2017/11/6746f822-70ee-341e-9c51-48587f38ef64.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 5000
-wp_guid: https://newclarity.us/pariatur-veniam-rem-nam/
+wp_guid: https://blog.newclarity.us/pariatur-veniam-rem-nam/
 wp_type: page
 ---
 

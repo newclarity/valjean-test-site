@@ -11,9 +11,9 @@ tags:
     - dolor-deserunt
     - laborum
     - quae-veritatis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 202
-wp_guid: https://newclarity.us/2015/08/14/minima-omnis-ullam-vel-ipsam-mollitia/
+wp_guid: https://blog.newclarity.us/2015/08/14/minima-omnis-ullam-vel-ipsam-mollitia/
 wp_comments: 4
 ---
 

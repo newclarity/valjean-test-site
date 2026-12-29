@@ -11,9 +11,9 @@ tags:
     - consequuntur-at
     - cupiditate-beatae
     - quasi-eos
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 62
-wp_guid: https://newclarity.us/2017/02/10/inventore-sed-veniam-voluptates-aut-corporis-quis/
+wp_guid: https://blog.newclarity.us/2017/02/10/inventore-sed-veniam-voluptates-aut-corporis-quis/
 wp_comments: 1
 ---
 

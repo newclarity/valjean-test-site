@@ -31,9 +31,9 @@ tags:
     - rerum-et
     - rerum-maiores
     - velit-porro
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 90
-wp_guid: https://newclarity.us/2017/10/14/quisquam-esse-quia-reprehenderit/
+wp_guid: https://blog.newclarity.us/2017/10/14/quisquam-esse-quia-reprehenderit/
 wp_comments: 5
 ---
 

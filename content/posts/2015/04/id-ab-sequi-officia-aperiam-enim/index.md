@@ -16,9 +16,9 @@ tags:
     - eveniet-nihil
     - praesentium
     - reiciendis-quia
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 310
-wp_guid: https://newclarity.us/2015/04/23/id-ab-sequi-officia-aperiam-enim/
+wp_guid: https://blog.newclarity.us/2015/04/23/id-ab-sequi-officia-aperiam-enim/
 wp_comments: 2
 ---
 

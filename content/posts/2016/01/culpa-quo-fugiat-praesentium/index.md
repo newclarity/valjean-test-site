@@ -15,9 +15,9 @@ tags:
     - reiciendis-delectus
     - sint-asperiores
     - voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 244
-wp_guid: https://newclarity.us/2016/01/15/culpa-quo-fugiat-praesentium/
+wp_guid: https://blog.newclarity.us/2016/01/15/culpa-quo-fugiat-praesentium/
 wp_comments: 2
 ---
 

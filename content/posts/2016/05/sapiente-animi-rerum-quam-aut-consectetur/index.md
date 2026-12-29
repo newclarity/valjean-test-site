@@ -21,9 +21,9 @@ categories:
 tags:
     - amet-nulla-aut
     - dolor-ut
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 206
-wp_guid: https://newclarity.us/2016/05/03/sapiente-animi-rerum-quam-aut-consectetur/
+wp_guid: https://blog.newclarity.us/2016/05/03/sapiente-animi-rerum-quam-aut-consectetur/
 wp_comments: 1
 ---
 

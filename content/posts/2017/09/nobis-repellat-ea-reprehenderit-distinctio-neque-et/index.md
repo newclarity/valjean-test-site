@@ -14,9 +14,9 @@ tags:
     - illum-impedit-quia
     - nemo-laboriosam-est
     - sequi-incidunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 36
-wp_guid: https://newclarity.us/2017/09/18/nobis-repellat-ea-reprehenderit-distinctio-neque-et/
+wp_guid: https://blog.newclarity.us/2017/09/18/nobis-repellat-ea-reprehenderit-distinctio-neque-et/
 wp_comments: 4
 ---
 

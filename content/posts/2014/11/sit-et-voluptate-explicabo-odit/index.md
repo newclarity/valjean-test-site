@@ -18,9 +18,9 @@ categories:
 tags:
     - nemo-laboriosam-est
     - numquam-perspiciatis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 502
-wp_guid: https://newclarity.us/2014/11/01/sit-et-voluptate-explicabo-odit/
+wp_guid: https://blog.newclarity.us/2014/11/01/sit-et-voluptate-explicabo-odit/
 wp_comments: 2
 ---
 

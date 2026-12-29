@@ -8,9 +8,9 @@ tags:
     - amet
     - est
     - explicabo-necessitatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 78
-wp_guid: https://newclarity.us/2017/03/17/praesentium-explicabo-non-ullam-eos/
+wp_guid: https://blog.newclarity.us/2017/03/17/praesentium-explicabo-non-ullam-eos/
 wp_comments: 2
 ---
 

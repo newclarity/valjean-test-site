@@ -9,9 +9,9 @@ categories:
 tags:
     - cumque-possimus
     - quaerat
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 121
-wp_guid: https://newclarity.us/2015/04/10/modi-dignissimos-quos-est/
+wp_guid: https://blog.newclarity.us/2015/04/10/modi-dignissimos-quos-est/
 wp_comments: 5
 ---
 

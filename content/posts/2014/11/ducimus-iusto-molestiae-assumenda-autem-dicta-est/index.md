@@ -12,9 +12,9 @@ tags:
     - illum-esse
     - incidunt-praesentium
     - ut-quas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4441
-wp_guid: https://newclarity.us/2014/11/01/ducimus-iusto-molestiae-assumenda-autem-dicta-est/
+wp_guid: https://blog.newclarity.us/2014/11/01/ducimus-iusto-molestiae-assumenda-autem-dicta-est/
 wp_comments: 1
 ---
 

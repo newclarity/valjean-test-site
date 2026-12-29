@@ -9,9 +9,9 @@ tags:
     - cumque-possimus
     - praesentium-asperiores
     - sequi-incidunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 99
-wp_guid: https://newclarity.us/2014/12/09/incidunt-qui-non-perspiciatis-corporis-et/
+wp_guid: https://blog.newclarity.us/2014/12/09/incidunt-qui-non-perspiciatis-corporis-et/
 wp_comments: 3
 ---
 

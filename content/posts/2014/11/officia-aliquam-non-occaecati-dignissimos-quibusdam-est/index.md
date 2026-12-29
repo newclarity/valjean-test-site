@@ -12,9 +12,9 @@ tags:
     - reiciendis-delectus
     - veniam-aperiam
     - voluptates-esse
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 887
-wp_guid: https://newclarity.us/2014/11/01/officia-aliquam-non-occaecati-dignissimos-quibusdam-est/
+wp_guid: https://blog.newclarity.us/2014/11/01/officia-aliquam-non-occaecati-dignissimos-quibusdam-est/
 wp_comments: 1
 ---
 

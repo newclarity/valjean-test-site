@@ -21,9 +21,9 @@ tags:
     - neque
     - quasi-eos
     - voluptatum-dolor
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 239
-wp_guid: https://newclarity.us/2016/11/13/eos-voluptatem-officiis-sed-est-repellat-quos/
+wp_guid: https://blog.newclarity.us/2016/11/13/eos-voluptatem-officiis-sed-est-repellat-quos/
 wp_comments: 1
 ---
 

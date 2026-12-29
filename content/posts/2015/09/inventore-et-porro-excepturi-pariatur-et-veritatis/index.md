@@ -23,9 +23,9 @@ tags:
     - maxime
     - officiis-magnam
     - voluptatem-dignissimos
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 262
-wp_guid: https://newclarity.us/2015/09/28/inventore-et-porro-excepturi-pariatur-et-veritatis/
+wp_guid: https://blog.newclarity.us/2015/09/28/inventore-et-porro-excepturi-pariatur-et-veritatis/
 wp_comments: 3
 ---
 

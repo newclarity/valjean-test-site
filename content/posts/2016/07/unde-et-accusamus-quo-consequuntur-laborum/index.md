@@ -11,9 +11,9 @@ tags:
     - rerum-et
     - ut-sed
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 186
-wp_guid: https://newclarity.us/2016/07/30/unde-et-accusamus-quo-consequuntur-laborum/
+wp_guid: https://blog.newclarity.us/2016/07/30/unde-et-accusamus-quo-consequuntur-laborum/
 wp_comments: 1
 ---
 

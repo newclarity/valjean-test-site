@@ -1,8 +1,8 @@
 {
-  "domain": "newclarity.us",
+  "domain": "blog.newclarity.us",
   "settings_dir": "newclarity-us",
   "bulk_redirects": {
-    "list": "newclarity_us_old_urls",
+    "list": "blog_newclarity_us_old_urls",
     "file": ".valjean/redirect-list.tsv",
     "live_checks": ["^/category/", "^/2016/"]
   }

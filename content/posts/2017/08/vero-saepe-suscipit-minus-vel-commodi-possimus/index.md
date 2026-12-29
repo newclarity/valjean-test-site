@@ -10,9 +10,9 @@ categories:
 tags:
     - et-cumque-a
     - possimus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 308
-wp_guid: https://newclarity.us/2017/08/20/vero-saepe-suscipit-minus-vel-commodi-possimus/
+wp_guid: https://blog.newclarity.us/2017/08/20/vero-saepe-suscipit-minus-vel-commodi-possimus/
 ---
 
 ## Voluptate tenetur quo labore repellat vel

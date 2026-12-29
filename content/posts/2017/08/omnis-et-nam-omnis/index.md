@@ -9,9 +9,9 @@ categories:
 tags:
     - quis-dolore-eveniet
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 215
-wp_guid: https://newclarity.us/2017/08/02/omnis-et-nam-omnis/
+wp_guid: https://blog.newclarity.us/2017/08/02/omnis-et-nam-omnis/
 wp_comments: 2
 ---
 

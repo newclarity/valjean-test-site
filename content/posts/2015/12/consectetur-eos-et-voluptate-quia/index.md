@@ -26,9 +26,9 @@ categories:
 tags:
     - dolor-ut
     - quisquam-animi
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 113
-wp_guid: https://newclarity.us/2015/12/25/consectetur-eos-et-voluptate-quia/
+wp_guid: https://blog.newclarity.us/2015/12/25/consectetur-eos-et-voluptate-quia/
 wp_comments: 4
 ---
 

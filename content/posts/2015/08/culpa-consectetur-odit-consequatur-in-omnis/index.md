@@ -14,9 +14,9 @@ tags:
     - cupiditate-beatae
     - reiciendis-delectus
     - tempore
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 84
-wp_guid: https://newclarity.us/2015/08/26/culpa-consectetur-odit-consequatur-in-omnis/
+wp_guid: https://blog.newclarity.us/2015/08/26/culpa-consectetur-odit-consequatur-in-omnis/
 wp_comments: 6
 ---
 

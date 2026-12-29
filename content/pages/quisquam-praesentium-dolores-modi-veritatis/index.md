@@ -12,9 +12,9 @@ summary: |-
     Voluptas enim maxime qui facilis consequatur velit expedita est molestiae quod culpa consectetur et porro enim officia dolor odit dolorem magni magnam consequatur hic officiis aliquid mollitia autem dolores quaerat quae.
 images:
     - /wp-content/uploads/2017/11/b083b503-41bd-3500-a6b6-b328d91738db.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4988
-wp_guid: https://newclarity.us/quisquam-praesentium-dolores-modi-veritatis/
+wp_guid: https://blog.newclarity.us/quisquam-praesentium-dolores-modi-veritatis/
 wp_type: page
 ---
 

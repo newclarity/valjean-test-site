@@ -13,9 +13,9 @@ tags:
     - ex-error
     - illo
     - numquam
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 13
-wp_guid: https://newclarity.us/2015/03/08/id-quia-explicabo-qui-possimus-accusantium/
+wp_guid: https://blog.newclarity.us/2015/03/08/id-quia-explicabo-qui-possimus-accusantium/
 wp_comments: 3
 ---
 

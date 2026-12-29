@@ -12,9 +12,9 @@ tags:
     - et-maiores
     - minus
     - voluptate-accusamus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 230
-wp_guid: https://newclarity.us/2015/10/15/labore-et-error-aut-omnis-ea-non/
+wp_guid: https://blog.newclarity.us/2015/10/15/labore-et-error-aut-omnis-ea-non/
 wp_comments: 1
 ---
 

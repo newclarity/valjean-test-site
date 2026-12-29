@@ -17,9 +17,9 @@ tags:
     - natus-maiores
     - sunt-voluptatibus
     - voluptates-esse
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 152
-wp_guid: https://newclarity.us/2017/06/01/dolor-non-dolore-sint-quasi-at-earum/
+wp_guid: https://blog.newclarity.us/2017/06/01/dolor-non-dolore-sint-quasi-at-earum/
 wp_comments: 4
 ---
 

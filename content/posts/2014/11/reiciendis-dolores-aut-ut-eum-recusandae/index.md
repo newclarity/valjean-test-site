@@ -11,9 +11,9 @@ tags:
     - beatae-nulla-dolorem
     - libero
     - ut
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4621
-wp_guid: https://newclarity.us/2014/11/01/reiciendis-dolores-aut-ut-eum-recusandae/
+wp_guid: https://blog.newclarity.us/2014/11/01/reiciendis-dolores-aut-ut-eum-recusandae/
 wp_comments: 3
 ---
 

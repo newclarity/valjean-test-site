@@ -9,9 +9,9 @@ tags:
     - est-et-et
     - facere-rerum-fuga
     - non-deleniti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 241
-wp_guid: https://newclarity.us/2017/06/30/magni-sint-quo-non-fuga-excepturi-vel/
+wp_guid: https://blog.newclarity.us/2017/06/30/magni-sint-quo-non-fuga-excepturi-vel/
 wp_comments: 4
 ---
 

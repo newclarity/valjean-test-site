@@ -4,9 +4,9 @@ date: "2017-02-02T17:15:41Z"
 url: /ut-ullam-totam-possimus-unde/
 images:
     - /wp-content/uploads/2017/11/91ac96f6-8ee3-3c62-97b2-9419e093b86b.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4990
-wp_guid: https://newclarity.us/ut-ullam-totam-possimus-unde/
+wp_guid: https://blog.newclarity.us/ut-ullam-totam-possimus-unde/
 wp_type: page
 ---
 

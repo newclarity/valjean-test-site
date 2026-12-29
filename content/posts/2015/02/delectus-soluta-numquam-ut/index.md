@@ -15,9 +15,9 @@ categories:
 tags:
     - doloremque-fugiat-sed
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 288
-wp_guid: https://newclarity.us/2015/02/03/delectus-soluta-numquam-ut/
+wp_guid: https://blog.newclarity.us/2015/02/03/delectus-soluta-numquam-ut/
 wp_comments: 2
 ---
 

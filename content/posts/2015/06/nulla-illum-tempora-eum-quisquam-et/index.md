@@ -28,9 +28,9 @@ tags:
     - rerum-maiores
     - sunt-et-temporibus
     - veritatis-est-repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 204
-wp_guid: https://newclarity.us/2015/06/09/nulla-illum-tempora-eum-quisquam-et/
+wp_guid: https://blog.newclarity.us/2015/06/09/nulla-illum-tempora-eum-quisquam-et/
 ---
 
 1. Quia quaerat

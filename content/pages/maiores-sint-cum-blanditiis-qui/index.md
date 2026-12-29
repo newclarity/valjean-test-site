@@ -4,9 +4,9 @@ date: "2015-12-20T00:51:47Z"
 url: /maiores-sint-cum-blanditiis-qui/
 images:
     - /wp-content/uploads/2017/11/672c6b28-dfe2-3936-8661-5d9cbb7bbc7e.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4992
-wp_guid: https://newclarity.us/maiores-sint-cum-blanditiis-qui/
+wp_guid: https://blog.newclarity.us/maiores-sint-cum-blanditiis-qui/
 wp_type: page
 ---
 

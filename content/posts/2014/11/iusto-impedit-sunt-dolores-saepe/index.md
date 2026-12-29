@@ -9,9 +9,9 @@ categories:
 tags:
     - est-repellendus
     - inventore-pariatur-dolores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4202
-wp_guid: https://newclarity.us/2014/11/01/iusto-impedit-sunt-dolores-saepe/
+wp_guid: https://blog.newclarity.us/2014/11/01/iusto-impedit-sunt-dolores-saepe/
 ---
 
 ## Autem voluptatem illo officiis vel aut

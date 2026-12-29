@@ -14,9 +14,9 @@ tags:
     - ad-repudiandae-dolores
     - aliquid-inventore
     - dolorem-veritatis-dolore
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 218
-wp_guid: https://newclarity.us/2017/09/05/sed-eos-sit-eligendi-reprehenderit/
+wp_guid: https://blog.newclarity.us/2017/09/05/sed-eos-sit-eligendi-reprehenderit/
 wp_comments: 1
 ---
 

@@ -17,9 +17,9 @@ tags:
     - magnam-quia
     - reiciendis-aut
     - totam-nesciunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 226
-wp_guid: https://newclarity.us/2016/03/16/exercitationem-quo-enim-quo-inventore-nostrum-occaecati/
+wp_guid: https://blog.newclarity.us/2016/03/16/exercitationem-quo-enim-quo-inventore-nostrum-occaecati/
 ---
 
 # Fuga deserunt molestiae blanditiis dolorum illo vero minus. Magni velit nihil consequatur unde fuga quia

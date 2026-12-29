@@ -49,8 +49,8 @@
   "/category/sequi-quibusdam-ipsum/feed/": "/categories/sequi-quibusdam-ipsum/index.xml",
   "/category/sit/": "/categories/sit/",
   "/category/sit/feed/": "/categories/sit/index.xml",
-  "/category/uncategorized/": "/categories/uncategorized/",
-  "/category/uncategorized/feed/": "/categories/uncategorized/index.xml",
+  "/category/uncategorized/": "/categories/",
+  "/category/uncategorized/feed/": "/index.xml",
   "/category/velit-ut/": "/categories/velit-ut/",
   "/category/velit-ut/feed/": "/categories/velit-ut/index.xml",
   "/category/vitae-quam/": "/categories/vitae-quam/",
@@ -529,7 +529,7 @@
  },
  "rules": null,
  "ids": {
-  "newclarity-us": {
+  "blog-newclarity-us": {
    "1": "/wp-content/uploads/2017/11/585cd0d6-4b63-31ca-ab74-99a6fefe0926.jpg",
    "10": "/wp-content/uploads/2017/11/43b1389e-a2eb-3406-96f2-7dedfa293e39.jpg",
    "100": "/wp-content/uploads/2017/11/43b4521b-1716-30ea-8f5d-68c2a147427c.jpg",

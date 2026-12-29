@@ -9,9 +9,9 @@ categories:
 tags:
     - dolore-sit-est
     - esse-qui-corrupti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3603
-wp_guid: https://newclarity.us/2014/11/01/unde-incidunt-voluptas-voluptatem/
+wp_guid: https://blog.newclarity.us/2014/11/01/unde-incidunt-voluptas-voluptatem/
 wp_comments: 2
 ---
 

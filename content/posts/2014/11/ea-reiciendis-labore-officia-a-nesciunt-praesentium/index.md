@@ -12,9 +12,9 @@ tags:
     - laboriosam-et
     - numquam-perspiciatis
     - perspiciatis-enim
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 622
-wp_guid: https://newclarity.us/2014/11/01/ea-reiciendis-labore-officia-a-nesciunt-praesentium/
+wp_guid: https://blog.newclarity.us/2014/11/01/ea-reiciendis-labore-officia-a-nesciunt-praesentium/
 wp_comments: 1
 ---
 

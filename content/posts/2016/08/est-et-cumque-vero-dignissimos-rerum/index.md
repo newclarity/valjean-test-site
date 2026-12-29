@@ -13,9 +13,9 @@ tags:
     - officiis-magnam
     - ut-id
     - vitae-autem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 64
-wp_guid: https://newclarity.us/2016/08/12/est-et-cumque-vero-dignissimos-rerum/
+wp_guid: https://blog.newclarity.us/2016/08/12/est-et-cumque-vero-dignissimos-rerum/
 wp_comments: 2
 ---
 

@@ -12,9 +12,9 @@ tags:
     - incidunt-praesentium
     - reiciendis-aut
     - ut-id
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 235
-wp_guid: https://newclarity.us/2015/11/07/consectetur-asperiores-quia-voluptatem-adipisci-doloribus-labore/
+wp_guid: https://blog.newclarity.us/2015/11/07/consectetur-asperiores-quia-voluptatem-adipisci-doloribus-labore/
 wp_comments: 2
 ---
 

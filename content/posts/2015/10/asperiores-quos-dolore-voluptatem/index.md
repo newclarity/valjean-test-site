@@ -17,9 +17,9 @@ tags:
     - fugiat-explicabo-consequuntur
     - itaque-eligendi
     - vitae-quae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 274
-wp_guid: https://newclarity.us/2015/10/04/asperiores-quos-dolore-voluptatem/
+wp_guid: https://blog.newclarity.us/2015/10/04/asperiores-quos-dolore-voluptatem/
 wp_comments: 1
 ---
 

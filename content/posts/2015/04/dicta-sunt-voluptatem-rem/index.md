@@ -19,9 +19,9 @@ tags:
     - laboriosam-et
     - totam-nesciunt
     - velit
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 164
-wp_guid: https://newclarity.us/2015/04/26/dicta-sunt-voluptatem-rem/
+wp_guid: https://blog.newclarity.us/2015/04/26/dicta-sunt-voluptatem-rem/
 wp_comments: 3
 ---
 

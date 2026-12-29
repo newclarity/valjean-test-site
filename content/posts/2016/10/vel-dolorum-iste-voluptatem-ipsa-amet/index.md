@@ -13,9 +13,9 @@ tags:
     - porro-nostrum
     - quisquam-harum-autem
     - rerum-maiores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 190
-wp_guid: https://newclarity.us/2016/10/16/vel-dolorum-iste-voluptatem-ipsa-amet/
+wp_guid: https://blog.newclarity.us/2016/10/16/vel-dolorum-iste-voluptatem-ipsa-amet/
 wp_comments: 2
 ---
 

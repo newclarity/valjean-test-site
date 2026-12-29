@@ -18,9 +18,9 @@ categories:
 tags:
     - amet-nulla-aut
     - sint-asperiores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 300
-wp_guid: https://newclarity.us/2017/05/09/odio-dolores-tempora-perferendis-dolorum-non/
+wp_guid: https://blog.newclarity.us/2017/05/09/odio-dolores-tempora-perferendis-dolorum-non/
 wp_comments: 5
 ---
 

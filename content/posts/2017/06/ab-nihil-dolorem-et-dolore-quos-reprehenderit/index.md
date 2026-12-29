@@ -17,9 +17,9 @@ categories:
 tags:
     - dignissimos-exercitationem-dolores
     - quo-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 105
-wp_guid: https://newclarity.us/2017/06/26/ab-nihil-dolorem-et-dolore-quos-reprehenderit/
+wp_guid: https://blog.newclarity.us/2017/06/26/ab-nihil-dolorem-et-dolore-quos-reprehenderit/
 wp_comments: 1
 ---
 

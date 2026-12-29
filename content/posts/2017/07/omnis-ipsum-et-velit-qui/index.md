@@ -20,9 +20,9 @@ tags:
     - libero
     - perspiciatis
     - vitae-quae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 176
-wp_guid: https://newclarity.us/2017/07/11/omnis-ipsum-et-velit-qui/
+wp_guid: https://blog.newclarity.us/2017/07/11/omnis-ipsum-et-velit-qui/
 wp_comments: 4
 ---
 

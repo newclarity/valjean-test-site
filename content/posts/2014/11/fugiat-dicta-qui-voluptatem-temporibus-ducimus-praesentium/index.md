@@ -12,9 +12,9 @@ tags:
     - est-aut
     - quisquam-et
     - voluptatem-blanditiis-architecto
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3663
-wp_guid: https://newclarity.us/2014/11/01/fugiat-dicta-qui-voluptatem-temporibus-ducimus-praesentium/
+wp_guid: https://blog.newclarity.us/2014/11/01/fugiat-dicta-qui-voluptatem-temporibus-ducimus-praesentium/
 wp_comments: 5
 ---
 

@@ -1329,6 +1329,10 @@ source	target
 /category/sit/page/4/	/categories/sit/
 /category/sit/page/5	/categories/sit/
 /category/sit/page/5/	/categories/sit/
+/category/uncategorized	/categories/
+/category/uncategorized/	/categories/
+/category/uncategorized/feed	/index.xml
+/category/uncategorized/feed/	/index.xml
 /category/velit-ut	/categories/velit-ut/
 /category/velit-ut/	/categories/velit-ut/
 /category/velit-ut/feed	/categories/velit-ut/index.xml

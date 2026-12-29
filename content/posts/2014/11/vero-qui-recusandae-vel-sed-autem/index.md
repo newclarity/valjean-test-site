@@ -17,9 +17,9 @@ tags:
     - quod-officia
     - tempore
     - voluptate-qui
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2319
-wp_guid: https://newclarity.us/2014/11/01/vero-qui-recusandae-vel-sed-autem/
+wp_guid: https://blog.newclarity.us/2014/11/01/vero-qui-recusandae-vel-sed-autem/
 wp_comments: 3
 ---
 

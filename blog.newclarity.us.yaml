@@ -1,11 +1,11 @@
 # valjean site file. Edit it, then run `valjean check` and `valjean convert`
 # with this file's name. Every key is documented in the valjean README.
 
-key: newclarity-us
+key: blog-newclarity-us
 # Every host the site was served from; the first is where missing media is
 # downloaded from. Links to any of them become site-relative.
 domains:
-  - newclarity.us
+  - blog.newclarity.us
 sources:
   # wxr: path/to/export.xml
   dump: wordpress/blog.sql

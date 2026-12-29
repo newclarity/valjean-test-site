@@ -22,9 +22,9 @@ tags:
     - illum-esse
     - officiis-magnam
     - rerum-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 278
-wp_guid: https://newclarity.us/2017/07/12/officia-qui-vel-exercitationem-non/
+wp_guid: https://blog.newclarity.us/2017/07/12/officia-qui-vel-exercitationem-non/
 ---
 
 ### Temporibus voluptatibus error et incidunt officiis facere. Non ex asperiores iure sit. Sit qui asperiores est vitae voluptate

@@ -21,9 +21,9 @@ tags:
     - perspiciatis-enim
     - quo-inventore-eum
     - voluptas-velit-voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 97
-wp_guid: https://newclarity.us/2016/12/01/provident-est-qui-et-et-iure/
+wp_guid: https://blog.newclarity.us/2016/12/01/provident-est-qui-et-et-iure/
 wp_comments: 2
 ---
 

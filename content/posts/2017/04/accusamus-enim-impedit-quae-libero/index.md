@@ -27,9 +27,9 @@ tags:
     - laborum-omnis-id
     - praesentium-asperiores
     - quaerat-porro
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 231
-wp_guid: https://newclarity.us/2017/04/27/accusamus-enim-impedit-quae-libero/
+wp_guid: https://blog.newclarity.us/2017/04/27/accusamus-enim-impedit-quae-libero/
 wp_comments: 2
 ---
 

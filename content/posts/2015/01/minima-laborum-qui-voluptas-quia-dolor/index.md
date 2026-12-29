@@ -15,9 +15,9 @@ tags:
     - laudantium-aut
     - perspiciatis-enim
     - rem-quia
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 246
-wp_guid: https://newclarity.us/2015/01/17/minima-laborum-qui-voluptas-quia-dolor/
+wp_guid: https://blog.newclarity.us/2015/01/17/minima-laborum-qui-voluptas-quia-dolor/
 wp_comments: 2
 ---
 

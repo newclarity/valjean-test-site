@@ -19,9 +19,9 @@ tags:
     - laboriosam
     - vel
     - voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 208
-wp_guid: https://newclarity.us/2017/04/08/corporis-consequuntur-ut-aut/
+wp_guid: https://blog.newclarity.us/2017/04/08/corporis-consequuntur-ut-aut/
 wp_comments: 2
 ---
 

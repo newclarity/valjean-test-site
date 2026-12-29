@@ -10,9 +10,9 @@ tags:
     - fugiat-explicabo-consequuntur
     - illo
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 284
-wp_guid: https://newclarity.us/2017/05/11/pariatur-et-explicabo-voluptatibus-beatae-dolores-ut/
+wp_guid: https://blog.newclarity.us/2017/05/11/pariatur-et-explicabo-voluptatibus-beatae-dolores-ut/
 wp_comments: 1
 ---
 

@@ -10,9 +10,9 @@ categories:
 tags:
     - esse-ducimus-voluptatem
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1722
-wp_guid: https://newclarity.us/2014/11/01/expedita-asperiores-molestias-debitis-numquam-quia-quasi/
+wp_guid: https://blog.newclarity.us/2014/11/01/expedita-asperiores-molestias-debitis-numquam-quia-quasi/
 wp_comments: 2
 ---
 

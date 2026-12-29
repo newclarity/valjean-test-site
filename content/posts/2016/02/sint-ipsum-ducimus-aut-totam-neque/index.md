@@ -17,9 +17,9 @@ tags:
     - non-non
     - velit
     - voluptatem-blanditiis-architecto
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 200
-wp_guid: https://newclarity.us/2016/02/13/sint-ipsum-ducimus-aut-totam-neque/
+wp_guid: https://blog.newclarity.us/2016/02/13/sint-ipsum-ducimus-aut-totam-neque/
 wp_comments: 1
 ---
 

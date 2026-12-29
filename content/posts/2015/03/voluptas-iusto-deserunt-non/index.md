@@ -19,9 +19,9 @@ tags:
     - doloribus-accusamus-magni
     - perspiciatis-nihil-voluptatem
     - totam-exercitationem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 210
-wp_guid: https://newclarity.us/2015/03/14/voluptas-iusto-deserunt-non/
+wp_guid: https://blog.newclarity.us/2015/03/14/voluptas-iusto-deserunt-non/
 wp_comments: 1
 ---
 

@@ -4,9 +4,9 @@ date: "2016-12-31T12:14:53Z"
 url: /iusto-aut-id-est-nulla-ea/
 images:
     - /wp-content/uploads/2017/11/12ed33ee-39b8-3731-91ea-fc3fa8fdb3fc.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4986
-wp_guid: https://newclarity.us/iusto-aut-id-est-nulla-ea/
+wp_guid: https://blog.newclarity.us/iusto-aut-id-est-nulla-ea/
 wp_type: page
 ---
 

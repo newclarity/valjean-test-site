@@ -10,9 +10,9 @@ categories:
 tags:
     - itaque-quo-iure
     - voluptatum-dolor
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 150
-wp_guid: https://newclarity.us/2015/09/28/libero-itaque-quae-cum/
+wp_guid: https://blog.newclarity.us/2015/09/28/libero-itaque-quae-cum/
 wp_comments: 3
 ---
 

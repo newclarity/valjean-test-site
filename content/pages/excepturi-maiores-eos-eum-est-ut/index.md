@@ -4,9 +4,9 @@ date: "2017-05-05T18:25:32Z"
 url: /excepturi-maiores-eos-eum-est-ut/
 images:
     - /wp-content/uploads/2017/11/3a8dbe9b-407d-3697-b191-7f7f896434cb.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4982
-wp_guid: https://newclarity.us/excepturi-maiores-eos-eum-est-ut/
+wp_guid: https://blog.newclarity.us/excepturi-maiores-eos-eum-est-ut/
 wp_type: page
 ---
 

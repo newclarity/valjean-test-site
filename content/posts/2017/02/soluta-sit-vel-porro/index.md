@@ -10,9 +10,9 @@ tags:
     - et-molestiae
     - placeat-minus-molestiae
     - possimus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 322
-wp_guid: https://newclarity.us/2017/02/24/soluta-sit-vel-porro/
+wp_guid: https://blog.newclarity.us/2017/02/24/soluta-sit-vel-porro/
 wp_comments: 3
 ---
 

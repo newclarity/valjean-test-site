@@ -9,9 +9,9 @@ tags:
     - amet-nulla-aut
     - incidunt-praesentium
     - magni-deserunt
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3395
-wp_guid: https://newclarity.us/2014/11/01/aut-est-quasi-omnis-id-et/
+wp_guid: https://blog.newclarity.us/2014/11/01/aut-est-quasi-omnis-id-et/
 wp_comments: 3
 ---
 

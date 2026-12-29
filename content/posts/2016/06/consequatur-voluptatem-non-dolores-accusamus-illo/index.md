@@ -10,9 +10,9 @@ tags:
     - dolor-deserunt
     - non-sapiente
     - quo-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 148
-wp_guid: https://newclarity.us/2016/06/03/consequatur-voluptatem-non-dolores-accusamus-illo/
+wp_guid: https://blog.newclarity.us/2016/06/03/consequatur-voluptatem-non-dolores-accusamus-illo/
 wp_comments: 3
 ---
 

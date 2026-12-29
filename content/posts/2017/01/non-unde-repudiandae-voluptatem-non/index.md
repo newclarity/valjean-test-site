@@ -20,9 +20,9 @@ tags:
     - esse-qui-corrupti
     - illum-esse
     - libero
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 92
-wp_guid: https://newclarity.us/2017/01/01/non-unde-repudiandae-voluptatem-non/
+wp_guid: https://blog.newclarity.us/2017/01/01/non-unde-repudiandae-voluptatem-non/
 wp_comments: 2
 ---
 

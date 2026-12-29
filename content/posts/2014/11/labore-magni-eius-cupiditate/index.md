@@ -8,9 +8,9 @@ categories:
 tags:
     - animi-qui
     - consequuntur-at
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2976
-wp_guid: https://newclarity.us/2014/11/01/labore-magni-eius-cupiditate/
+wp_guid: https://blog.newclarity.us/2014/11/01/labore-magni-eius-cupiditate/
 wp_comments: 1
 ---
 

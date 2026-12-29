@@ -13,9 +13,9 @@ categories:
 tags:
     - doloremque-fugiat-sed
     - maxime
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4
-wp_guid: https://newclarity.us/2016/09/25/molestias-veritatis-laborum-incidunt-voluptatibus-rerum/
+wp_guid: https://blog.newclarity.us/2016/09/25/molestias-veritatis-laborum-incidunt-voluptatibus-rerum/
 wp_comments: 1
 ---
 

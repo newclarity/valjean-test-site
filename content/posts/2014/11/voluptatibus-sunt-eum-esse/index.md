@@ -12,9 +12,9 @@ categories:
 tags:
     - itaque-eligendi
     - nihil-tempore
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2619
-wp_guid: https://newclarity.us/2014/11/01/voluptatibus-sunt-eum-esse/
+wp_guid: https://blog.newclarity.us/2014/11/01/voluptatibus-sunt-eum-esse/
 wp_comments: 4
 ---
 

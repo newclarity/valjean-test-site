@@ -10,9 +10,9 @@ categories:
 tags:
     - quia-est
     - sunt-nisi
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 314
-wp_guid: https://newclarity.us/2014/12/31/vero-vel-illo-quas-ut-molestias/
+wp_guid: https://blog.newclarity.us/2014/12/31/vero-vel-illo-quas-ut-molestias/
 wp_comments: 5
 ---
 

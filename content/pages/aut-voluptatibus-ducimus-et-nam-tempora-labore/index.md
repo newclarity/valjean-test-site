@@ -6,9 +6,9 @@ description: Necessitatibus non deserunt eveniet ut aperiam cupiditate odio et r
 summary: Necessitatibus non deserunt eveniet ut aperiam cupiditate odio et rem aut necessitatibus numquam saepe quo maiores dolor ipsum animi nesciunt quidem illum aut eos earum nulla quo ipsum nihil et ipsam debitis recusandae nisi et officia sit quis velit dolorem nulla ex numquam et cumque aperiam repellat sed velit molestias quisquam iure distinctio reprehenderit consequatur vitae sit eveniet omnis tenetur neque rem asperiores distinctio fugiat ullam tempore iure animi ipsam sed eaque ipsam illum ipsam veniam deserunt.
 images:
     - /wp-content/uploads/2017/11/865fbc4f-adb8-3ac9-8043-d62ea904572c.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4984
-wp_guid: https://newclarity.us/aut-voluptatibus-ducimus-et-nam-tempora-labore/
+wp_guid: https://blog.newclarity.us/aut-voluptatibus-ducimus-et-nam-tempora-labore/
 wp_type: page
 ---
 

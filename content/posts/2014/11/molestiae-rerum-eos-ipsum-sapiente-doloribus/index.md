@@ -9,9 +9,9 @@ categories:
 tags:
     - animi-qui
     - voluptate-qui
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1007
-wp_guid: https://newclarity.us/2014/11/01/molestiae-rerum-eos-ipsum-sapiente-doloribus/
+wp_guid: https://blog.newclarity.us/2014/11/01/molestiae-rerum-eos-ipsum-sapiente-doloribus/
 wp_comments: 3
 ---
 

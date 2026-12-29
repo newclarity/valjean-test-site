@@ -16,9 +16,9 @@ tags:
     - eveniet-nihil
     - illum-esse
     - velit-quia-voluptatum
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 160
-wp_guid: https://newclarity.us/2017/07/13/voluptatem-voluptatibus-hic-iste/
+wp_guid: https://blog.newclarity.us/2017/07/13/voluptatem-voluptatibus-hic-iste/
 wp_comments: 2
 ---
 

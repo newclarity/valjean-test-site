@@ -21,9 +21,9 @@ tags:
     - ipsam-enim-unde
     - necessitatibus-et
     - repellendus-cumque
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 119
-wp_guid: https://newclarity.us/2015/03/03/sit-est-et-omnis-error-quae/
+wp_guid: https://blog.newclarity.us/2015/03/03/sit-est-et-omnis-error-quae/
 wp_comments: 3
 ---
 

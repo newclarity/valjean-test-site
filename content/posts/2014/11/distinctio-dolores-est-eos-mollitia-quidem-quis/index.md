@@ -12,9 +12,9 @@ tags:
     - illum-dolorem-sint
     - provident-magnam
     - ut-vitae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3993
-wp_guid: https://newclarity.us/2014/11/01/distinctio-dolores-est-eos-mollitia-quidem-quis/
+wp_guid: https://blog.newclarity.us/2014/11/01/distinctio-dolores-est-eos-mollitia-quidem-quis/
 ---
 
 <p><img src="/wp-content/uploads/2017/11/f99d5ec1-5c17-3fdd-8035-a926d8294e35.jpg" alt="" class="alignnone" loading="lazy"></p>

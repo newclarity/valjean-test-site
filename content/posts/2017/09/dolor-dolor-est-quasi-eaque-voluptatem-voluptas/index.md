@@ -13,9 +13,9 @@ tags:
     - et-molestiae
     - quaerat-porro
     - totam-exercitationem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 86
-wp_guid: https://newclarity.us/2017/09/11/dolor-dolor-est-quasi-eaque-voluptatem-voluptas/
+wp_guid: https://blog.newclarity.us/2017/09/11/dolor-dolor-est-quasi-eaque-voluptatem-voluptas/
 wp_comments: 2
 ---
 

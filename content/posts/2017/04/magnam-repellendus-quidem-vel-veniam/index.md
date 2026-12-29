@@ -11,9 +11,9 @@ categories:
 tags:
     - amet
     - doloribus-accusamus-magni
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 224
-wp_guid: https://newclarity.us/2017/04/17/magnam-repellendus-quidem-vel-veniam/
+wp_guid: https://blog.newclarity.us/2017/04/17/magnam-repellendus-quidem-vel-veniam/
 wp_comments: 3
 ---
 

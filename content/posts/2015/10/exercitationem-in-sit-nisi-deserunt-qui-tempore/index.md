@@ -13,9 +13,9 @@ tags:
     - voluptas
     - voluptatem-facere
     - voluptatem-quia-fugiat
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 144
-wp_guid: https://newclarity.us/2015/10/29/exercitationem-in-sit-nisi-deserunt-qui-tempore/
+wp_guid: https://blog.newclarity.us/2015/10/29/exercitationem-in-sit-nisi-deserunt-qui-tempore/
 wp_comments: 3
 ---
 

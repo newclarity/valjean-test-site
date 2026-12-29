@@ -9,9 +9,9 @@ tags:
     - amet-nulla-aut
     - placeat-minus-molestiae
     - quo-voluptas
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 29
-wp_guid: https://newclarity.us/2017/02/16/id-repellat-non-et-hic-ipsum-dolore/
+wp_guid: https://blog.newclarity.us/2017/02/16/id-repellat-non-et-hic-ipsum-dolore/
 wp_comments: 2
 ---
 

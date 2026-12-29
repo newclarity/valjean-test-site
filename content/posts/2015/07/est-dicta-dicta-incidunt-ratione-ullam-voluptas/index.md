@@ -10,9 +10,9 @@ categories:
 tags:
     - facere-rerum-fuga
     - quis-dolore-eveniet
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 26
-wp_guid: https://newclarity.us/2015/07/25/est-dicta-dicta-incidunt-ratione-ullam-voluptas/
+wp_guid: https://blog.newclarity.us/2015/07/25/est-dicta-dicta-incidunt-ratione-ullam-voluptas/
 wp_comments: 4
 ---
 

@@ -9,9 +9,9 @@ categories:
 tags:
     - cumque-possimus
     - porro-nostrum
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 858
-wp_guid: https://newclarity.us/2014/11/01/dolor-totam-ipsam-inventore-et-omnis/
+wp_guid: https://blog.newclarity.us/2014/11/01/dolor-totam-ipsam-inventore-et-omnis/
 wp_comments: 2
 ---
 

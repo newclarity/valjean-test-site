@@ -11,9 +11,9 @@ tags:
     - cumque-possimus
     - delectus-impedit-quod
     - omnis-corrupti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 798
-wp_guid: https://newclarity.us/2014/11/01/deleniti-deleniti-velit-ut-distinctio/
+wp_guid: https://blog.newclarity.us/2014/11/01/deleniti-deleniti-velit-ut-distinctio/
 ---
 
 > [Quos vel fuga ex et](https://example.com/dicta-repellat-sunt-molestias-soluta-porro "Facere consequatur deserunt.") [necessitatibus voluptas. Totam](https://example.com/eligendi-voluptatem-aut-est-alias.html "Consequatur rem nesciunt.") [quia quas sed.](https://example.com/est-dolorem-velit-sunt-sed-quisquam-non.html "Maxime aut autem laudantium.") quibusdam veritatis et ullam. Quas [magni et deleniti deleniti.](https://example.com/deleniti-est-quia-possimus-ea "Aut aliquid exercitationem eveniet ratione iusto.")

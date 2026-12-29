@@ -4,9 +4,9 @@ date: "2015-03-25T22:15:27Z"
 url: /aut-perferendis-velit-eius-molestiae/
 images:
     - /wp-content/uploads/2017/11/41a188df-8c39-3996-9766-ac714610a7ae.jpg
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 4994
-wp_guid: https://newclarity.us/aut-perferendis-velit-eius-molestiae/
+wp_guid: https://blog.newclarity.us/aut-perferendis-velit-eius-molestiae/
 wp_type: page
 ---
 

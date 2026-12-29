@@ -28,9 +28,9 @@ tags:
     - assumenda-minus
     - qui-qui
     - voluptas-velit-voluptatem
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 217
-wp_guid: https://newclarity.us/2016/12/07/sit-sit-deserunt-ea/
+wp_guid: https://blog.newclarity.us/2016/12/07/sit-sit-deserunt-ea/
 ---
 
 1. Ullam

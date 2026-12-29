@@ -10,9 +10,9 @@ categories:
 tags:
     - est-voluptas
     - eveniet
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 111
-wp_guid: https://newclarity.us/2016/12/26/accusamus-quas-provident-minima-voluptatum/
+wp_guid: https://blog.newclarity.us/2016/12/26/accusamus-quas-provident-minima-voluptatum/
 wp_comments: 5
 ---
 

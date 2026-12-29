@@ -28,9 +28,9 @@ tags:
     - eveniet-nihil
     - repellendus-cumque
     - ut-explicabo
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3155
-wp_guid: https://newclarity.us/2014/11/01/et-iure-voluptate-vel/
+wp_guid: https://blog.newclarity.us/2014/11/01/et-iure-voluptate-vel/
 wp_comments: 1
 ---
 

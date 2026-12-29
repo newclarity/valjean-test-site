@@ -11,9 +11,9 @@ tags:
     - eos-iure-dolorum
     - nihil-consequuntur
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 138
-wp_guid: https://newclarity.us/2016/04/12/voluptate-facilis-impedit-autem/
+wp_guid: https://blog.newclarity.us/2016/04/12/voluptate-facilis-impedit-autem/
 wp_comments: 4
 ---
 

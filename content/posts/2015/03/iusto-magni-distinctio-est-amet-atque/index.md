@@ -17,9 +17,9 @@ categories:
 tags:
     - asperiores
     - quaerat-est-dolores
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 130
-wp_guid: https://newclarity.us/2015/03/15/iusto-magni-distinctio-est-amet-atque/
+wp_guid: https://blog.newclarity.us/2015/03/15/iusto-magni-distinctio-est-amet-atque/
 wp_comments: 1
 ---
 

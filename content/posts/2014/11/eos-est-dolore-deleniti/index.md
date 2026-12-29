@@ -12,9 +12,9 @@ tags:
     - dolorem
     - eos-iure-dolorum
     - illum-esse
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1423
-wp_guid: https://newclarity.us/2014/11/01/eos-est-dolore-deleniti/
+wp_guid: https://blog.newclarity.us/2014/11/01/eos-est-dolore-deleniti/
 wp_comments: 2
 ---
 

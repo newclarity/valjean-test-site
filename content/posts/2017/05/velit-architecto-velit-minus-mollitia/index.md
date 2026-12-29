@@ -23,9 +23,9 @@ tags:
     - repellendus
     - ut-id
     - voluptatem-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 20
-wp_guid: https://newclarity.us/2017/05/03/velit-architecto-velit-minus-mollitia/
+wp_guid: https://blog.newclarity.us/2017/05/03/velit-architecto-velit-minus-mollitia/
 wp_comments: 2
 ---
 

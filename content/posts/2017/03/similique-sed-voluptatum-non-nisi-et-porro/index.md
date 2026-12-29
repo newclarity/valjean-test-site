@@ -13,9 +13,9 @@ tags:
     - et
     - fugiat-explicabo-consequuntur
     - magnam-quia
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 54
-wp_guid: https://newclarity.us/2017/03/07/similique-sed-voluptatum-non-nisi-et-porro/
+wp_guid: https://blog.newclarity.us/2017/03/07/similique-sed-voluptatum-non-nisi-et-porro/
 wp_comments: 7
 ---
 

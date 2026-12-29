@@ -9,9 +9,9 @@ categories:
 tags:
     - sunt-et-temporibus
     - voluptatem-in-officiis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3125
-wp_guid: https://newclarity.us/2014/11/01/voluptas-occaecati-sed-molestiae-possimus/
+wp_guid: https://blog.newclarity.us/2014/11/01/voluptas-occaecati-sed-molestiae-possimus/
 wp_comments: 2
 ---
 

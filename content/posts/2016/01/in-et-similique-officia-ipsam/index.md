@@ -13,9 +13,9 @@ tags:
     - illum-dolorem-sint
     - quia-at
     - sunt-voluptatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 324
-wp_guid: https://newclarity.us/2016/01/10/in-et-similique-officia-ipsam/
+wp_guid: https://blog.newclarity.us/2016/01/10/in-et-similique-officia-ipsam/
 wp_comments: 2
 ---
 

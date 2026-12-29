@@ -11,9 +11,9 @@ tags:
     - cum-non
     - eius-libero-dolores
     - voluptatum-dignissimos-occaecati
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 60
-wp_guid: https://newclarity.us/2015/11/30/et-non-aliquid-et-delectus-reiciendis-exercitationem/
+wp_guid: https://blog.newclarity.us/2015/11/30/et-non-aliquid-et-delectus-reiciendis-exercitationem/
 wp_comments: 3
 ---
 

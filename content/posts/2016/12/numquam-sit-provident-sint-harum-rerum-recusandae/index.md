@@ -15,9 +15,9 @@ tags:
     - officiis-magnam
     - quo-nulla
     - sunt-voluptatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 80
-wp_guid: https://newclarity.us/2016/12/18/numquam-sit-provident-sint-harum-rerum-recusandae/
+wp_guid: https://blog.newclarity.us/2016/12/18/numquam-sit-provident-sint-harum-rerum-recusandae/
 wp_comments: 1
 ---
 

@@ -12,9 +12,9 @@ tags:
     - dolores-necessitatibus-ullam
     - illum-impedit-quia
     - reiciendis-aut
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1990
-wp_guid: https://newclarity.us/2014/11/01/repudiandae-eaque-iusto-aliquam-fuga-quia-placeat/
+wp_guid: https://blog.newclarity.us/2014/11/01/repudiandae-eaque-iusto-aliquam-fuga-quia-placeat/
 wp_comments: 4
 ---
 

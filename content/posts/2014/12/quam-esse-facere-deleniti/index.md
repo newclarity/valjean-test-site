@@ -14,9 +14,9 @@ tags:
     - maxime
     - praesentium
     - reiciendis-delectus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 248
-wp_guid: https://newclarity.us/2014/12/28/quam-esse-facere-deleniti/
+wp_guid: https://blog.newclarity.us/2014/12/28/quam-esse-facere-deleniti/
 wp_comments: 3
 ---
 

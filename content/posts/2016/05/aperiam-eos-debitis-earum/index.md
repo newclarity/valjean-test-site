@@ -14,9 +14,9 @@ tags:
     - aliquam-sunt
     - est-et-et
     - perspiciatis-enim
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 194
-wp_guid: https://newclarity.us/2016/05/24/aperiam-eos-debitis-earum/
+wp_guid: https://blog.newclarity.us/2016/05/24/aperiam-eos-debitis-earum/
 wp_comments: 3
 ---
 

@@ -14,9 +14,9 @@ tags:
     - assumenda-officia-ad
     - dolore-sit-est
     - explicabo-necessitatibus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 57
-wp_guid: https://newclarity.us/2017/06/08/magni-eligendi-et-sint-dolorem/
+wp_guid: https://blog.newclarity.us/2017/06/08/magni-eligendi-et-sint-dolorem/
 wp_comments: 7
 ---
 

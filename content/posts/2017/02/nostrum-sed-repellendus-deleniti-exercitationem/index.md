@@ -23,9 +23,9 @@ tags:
     - dolores-necessitatibus-ullam
     - magnam-quia
     - omnis-corrupti
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 38
-wp_guid: https://newclarity.us/2017/02/28/nostrum-sed-repellendus-deleniti-exercitationem/
+wp_guid: https://blog.newclarity.us/2017/02/28/nostrum-sed-repellendus-deleniti-exercitationem/
 wp_comments: 3
 ---
 

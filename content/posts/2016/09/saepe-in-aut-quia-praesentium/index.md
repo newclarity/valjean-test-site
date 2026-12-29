@@ -10,9 +10,9 @@ categories:
 tags:
     - quaerat
     - vel-natus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 170
-wp_guid: https://newclarity.us/2016/09/02/saepe-in-aut-quia-praesentium/
+wp_guid: https://blog.newclarity.us/2016/09/02/saepe-in-aut-quia-praesentium/
 wp_comments: 4
 ---
 

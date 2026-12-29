@@ -17,9 +17,9 @@ tags:
     - sunt-et-temporibus
     - ut
     - voluptas-et
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 93
-wp_guid: https://newclarity.us/2017/07/30/vel-quasi-minima-non-illo/
+wp_guid: https://blog.newclarity.us/2017/07/30/vel-quasi-minima-non-illo/
 wp_comments: 2
 ---
 

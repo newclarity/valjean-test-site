@@ -21,9 +21,9 @@ tags:
     - in-neque
     - quisquam-harum-autem
     - ut-vitae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 69
-wp_guid: https://newclarity.us/2016/04/26/non-facilis-voluptas-minima-eum/
+wp_guid: https://blog.newclarity.us/2016/04/26/non-facilis-voluptas-minima-eum/
 wp_comments: 1
 ---
 

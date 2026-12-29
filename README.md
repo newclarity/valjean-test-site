@@ -1,11 +1,11 @@
-# Valjean test site
+# Valjean blog test site
 
-A sample blog converted from WordPress to [Hugo](https://gohugo.io/) by [Valjean](https://valjean.app/), served at `newclarity.us` to test the whole move: conversion, hosting and redirects. It isn't a real site, and its text is filler.
+A sample blog converted from WordPress to [Hugo](https://gohugo.io/) by [Valjean](https://valjean.app/), served at `blog.newclarity.us` to test the whole move on a subdomain: conversion, hosting and redirects. It isn't a real site, and its text is filler.
 
 To repeat the conversion, install Valjean and Hugo, then run these from this folder:
 
 ```bash
-valjean convert --force newclarity.us.yaml
+valjean convert --force blog.newclarity.us.yaml
 ```
 
 ```bash
@@ -13,10 +13,10 @@ hugo
 ```
 
 ```bash
-valjean redirects build newclarity.us.yaml
+valjean redirects build blog.newclarity.us.yaml
 ```
 
-`wordpress/blog.sql` is the old WordPress database, with 300 posts, 10 pages and 721 comments. Its two user accounts are made up and have no passwords. `newclarity.us.yaml` holds the choices for the conversion, and `services.json` describes the Cloudflare redirects.
+`wordpress/blog.sql` is the old WordPress database, with 300 posts, 10 pages and 721 comments. Its two user accounts are made up and have no passwords. `blog.newclarity.us.yaml` holds the choices for the conversion, and `services.json` describes the Cloudflare redirects.
 
 ## Where the content came from
 

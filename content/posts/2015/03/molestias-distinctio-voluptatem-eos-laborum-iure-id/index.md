@@ -17,9 +17,9 @@ tags:
     - praesentium-asperiores
     - qui
     - velit
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 280
-wp_guid: https://newclarity.us/2015/03/14/molestias-distinctio-voluptatem-eos-laborum-iure-id/
+wp_guid: https://blog.newclarity.us/2015/03/14/molestias-distinctio-voluptatem-eos-laborum-iure-id/
 wp_comments: 4
 ---
 

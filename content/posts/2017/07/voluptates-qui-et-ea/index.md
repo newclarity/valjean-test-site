@@ -8,9 +8,9 @@ tags:
     - aliquam-sunt
     - cupiditate-beatae
     - dolor-vero
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 146
-wp_guid: https://newclarity.us/2017/07/13/voluptates-qui-et-ea/
+wp_guid: https://blog.newclarity.us/2017/07/13/voluptates-qui-et-ea/
 wp_comments: 3
 ---
 

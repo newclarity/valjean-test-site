@@ -7,9 +7,9 @@ categories:
 tags:
     - maxime
     - nihil-consequuntur
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 651
-wp_guid: https://newclarity.us/2014/11/01/deserunt-dolorem-facere-ad-quod-sit/
+wp_guid: https://blog.newclarity.us/2014/11/01/deserunt-dolorem-facere-ad-quod-sit/
 wp_comments: 3
 ---
 

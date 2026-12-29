@@ -24,9 +24,9 @@ tags:
     - inventore-pariatur-dolores
     - itaque-quo-iure
     - repellendus
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 1662
-wp_guid: https://newclarity.us/2014/11/01/laborum-dolore-autem-quia-consequatur/
+wp_guid: https://blog.newclarity.us/2014/11/01/laborum-dolore-autem-quia-consequatur/
 wp_comments: 1
 ---
 

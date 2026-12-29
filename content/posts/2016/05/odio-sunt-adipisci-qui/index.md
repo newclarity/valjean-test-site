@@ -13,9 +13,9 @@ tags:
     - enim
     - illum-esse
     - placeat-minus-molestiae
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 66
-wp_guid: https://newclarity.us/2016/05/21/odio-sunt-adipisci-qui/
+wp_guid: https://blog.newclarity.us/2016/05/21/odio-sunt-adipisci-qui/
 wp_comments: 3
 ---
 

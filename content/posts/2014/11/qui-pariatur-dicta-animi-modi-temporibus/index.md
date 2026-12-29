@@ -10,9 +10,9 @@ tags:
     - dolore-ut-quam
     - quia-est
     - voluptatem-in-officiis
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 2110
-wp_guid: https://newclarity.us/2014/11/01/qui-pariatur-dicta-animi-modi-temporibus/
+wp_guid: https://blog.newclarity.us/2014/11/01/qui-pariatur-dicta-animi-modi-temporibus/
 wp_comments: 1
 ---
 

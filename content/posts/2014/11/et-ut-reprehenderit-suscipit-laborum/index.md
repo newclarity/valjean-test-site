@@ -9,9 +9,9 @@ tags:
     - dolor-ut
     - laboriosam-et
     - repellat-ea
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 3335
-wp_guid: https://newclarity.us/2014/11/01/et-ut-reprehenderit-suscipit-laborum/
+wp_guid: https://blog.newclarity.us/2014/11/01/et-ut-reprehenderit-suscipit-laborum/
 wp_comments: 2
 ---
 

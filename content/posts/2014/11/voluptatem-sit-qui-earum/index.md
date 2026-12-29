@@ -10,9 +10,9 @@ tags:
     - itaque-eligendi
     - quae-veritatis
     - ut-explicabo
-wp_site: newclarity-us
+wp_site: blog-newclarity-us
 wp_id: 562
-wp_guid: https://newclarity.us/2014/11/01/voluptatem-sit-qui-earum/
+wp_guid: https://blog.newclarity.us/2014/11/01/voluptatem-sit-qui-earum/
 wp_comments: 2
 ---
 
